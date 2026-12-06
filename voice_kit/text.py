@@ -93,6 +93,8 @@ def say_year(y, decade=False):
     if 2000 <= y < 2010:
         return "two thousands" if decade else "two thousand" + (" " + ONES[lo] if lo else "")
     if decade:
+        if lo == 0:
+            return f"{two_digits(hi)} hundreds"                  # the 1900s
         last = two_digits(lo)
         return f"{two_digits(hi)} {last[:-1] + 'ies' if last.endswith('y') else last + 's'}"
     if lo == 0:
@@ -102,6 +104,7 @@ def say_year(y, decade=False):
 
 def speak_years(t):
     """The voice reads 1991 as "nineteen hundred ninety-one" and 1839 as "one thousand eight hundred..."."""
+    t = re.sub(r"(?<=[A-Za-z])(?=(?:1[1-9]\d\d|20\d\d)\b)", " ", t)              # "M1841 Howitzer": M eighteen forty-one
     t = re.sub(YEAR + r"[-–](\d\d)\b", lambda m: f"{m[1]} to {m[1][:2]}{m[2]}", t)   # 2025-26 season
     t = re.sub(YEAR + r"[-–]" + YEAR, r"\1 to \2", t)                                  # 1839-1852
     t = re.sub(YEAR + r"['’]?s\b", lambda m: say_year(int(m[1]), decade=True), t)  # the 1950s, the 1850's
@@ -132,6 +135,7 @@ def old_states(t):
 
 def speakable(text):
     """Rewrite symbols and abbreviations the voice would otherwise read awkwardly."""
+    text = text.replace("ﬁ", "fi").replace("ﬂ", "fl").replace("ﬀ", "ff")   # ligatures copied from PDFs ("Springﬁeld")
     text = re.sub(r"\bca\. (?=\d)", "circa ", text)   # "ca. 1807", before the year becomes words
     text = re.sub(r"\bEst\. (?=\d)", "Established ", text)   # "Saint Paul's Church Est. 1838"
     # Years first, while counts still carry their commas ("1,839 people" is not a year).
@@ -172,8 +176,10 @@ def speakable(text):
     for abbr, word in WORDS.items():
         t = expand(t, abbr, word)
     t = old_states(t)
-    t = re.sub(r",? Jr\.", " Junior", t)
-    t = re.sub(r",? Sr\.", " Senior", t)
+    t = re.sub(r"\b(?:SR|Sr)[- ](?=\d)", "State Road ", t)        # Florida's "SR-590"
+    t = re.sub(r"\b(?:CR|Cr)[- ](?=\d)", "County Road ", t)
+    t = re.sub(r",? Jr(?:\.|\b(?![-'’]))", " Junior", t)           # with or without its full stop
+    t = re.sub(r",? Sr(?:\.|\b(?![-'’]))", " Senior", t)
     for abbr, word in TITLES.items():
         t = re.sub(rf"\b{abbr}\. (?=[A-Z])", word + " ", t)
     for pattern, words in UNITS:

@@ -44,7 +44,8 @@ class Phonemizer:
         # A lowercase entry also covers the word capitalized at the start of a sentence.
         lexicon.update({k[0].upper() + k[1:]: v for k, v in lexicon.items() if k.islower() and k[0].upper() + k[1:] not in lexicon})
         self.lexicon = lexicon
-        words = "|".join(sorted(map(re.escape, lexicon), key=len, reverse=True))
+        # An apostrophe in an entry ("B'nai") matches a curly one in the text too.
+        words = "|".join(re.escape(k).replace("'", "['’]") for k in sorted(lexicon, key=len, reverse=True))
         # Whole words only, plus plural or possessive endings ("Houthis", "Pentagon's"). A hyphen counts
         # as a word boundary ("Pentagon-wide"), as it does in the check; longer entries are tried first,
         # so a hyphenated or two-word entry ("Boca Raton") still wins over its parts.
@@ -59,7 +60,7 @@ class Phonemizer:
         phonemize = lambda t: kokoro_vowels(self.espeak(t, lang)) if t.strip() else ""
         swaps = []   # (start, end, phonemes)
         if self.pattern:
-            swaps += [(m.start(), m.end(), self.lexicon[m[1]] + ("z" if m[2] else ""))
+            swaps += [(m.start(), m.end(), self.lexicon[m[1].replace("’", "'")] + ("z" if m[2] else ""))
                       for m in self.pattern.finditer(text)]
         for start, end, word, kind in choices(text):
             if kind not in ("noun", "verb"):   # a sense with fixed phonemes ("lead" the metal)

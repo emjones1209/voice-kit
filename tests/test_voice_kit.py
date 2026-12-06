@@ -42,6 +42,8 @@ class Text(unittest.TestCase):
         self.assertEqual(speakable("In 1905, $4.90 bought 3.5 pounds."),
                          "In nineteen oh five, 4 dollars and 90 cents bought 3 point 5 pounds.")
         self.assertEqual(speakable("the 1950s"), "The nineteen fifties")
+        self.assertEqual(speakable("the early 1900s"), "The early nineteen hundreds")
+        self.assertEqual(speakable("M1841 Mountain Howitzer"), "M eighteen forty-one Mountain Howitzer")
         self.assertEqual(speakable("Pope Leo XIV"), "Pope Leo the 14th")
 
     def test_abbreviations(self):
@@ -53,6 +55,8 @@ class Text(unittest.TestCase):
         self.assertEqual(speakable("Huntsville, Ala. The city"), "Huntsville, Alabama. The city")
         self.assertEqual(speakable("the 1850's"), "The eighteen fifties")
         self.assertEqual(speakable("Baptist Church, Est. 1870."), "Baptist Church, Established eighteen seventy.")
+        self.assertEqual(speakable("Albert Turner, Sr"), "Albert Turner Senior")
+        self.assertEqual(speakable("It carries Sr-590 and CR 664."), "It carries State Road 590 and County Road 664.")
 
 
 class Heteronyms(unittest.TestCase):
@@ -74,6 +78,9 @@ class Phonemes(unittest.TestCase):
     def test_fixes_apply_with_endings(self):
         fix = lexicon.load()["Houthi"]
         self.assertIn(fix + "z", self.ph.phonemes("The Houthis said."))
+
+    def test_curly_apostrophes(self):
+        self.assertIn(lexicon.load()["B'nai"], self.ph.phonemes("Temple B’nai Sholom."))
 
     def test_app_entries_win(self):
         from kokoro_onnx.tokenizer import Tokenizer
