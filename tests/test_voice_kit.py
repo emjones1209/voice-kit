@@ -1,0 +1,76 @@
+"""Run with: python -m unittest discover tests   (the phonemes tests need kokoro-onnx; they skip without it)."""
+import json
+import unittest
+
+from voice_kit import lexicon
+from voice_kit.heteronyms import choices
+from voice_kit.text import speakable
+
+
+class Lists(unittest.TestCase):
+    def test_pronunciations_file(self):
+        pairs = json.loads(lexicon.LEXICON_FILE.read_text(encoding="utf-8"), object_pairs_hook=lambda p: p)
+        keys = [k for k, _ in pairs]
+        self.assertEqual(len(keys), len(set(keys)), "a word is listed twice")
+        for word, ipa in pairs:
+            if word.startswith("_"):
+                continue
+            self.assertTrue(word.strip() == word and ipa.strip() == ipa and ipa, word)
+            self.assertNotIn("=", ipa, word)
+
+    def test_phonemes_are_ones_kokoro_knows(self):
+        try:
+            from kokoro_onnx.config import DEFAULT_VOCAB as vocab  # noqa: N811
+        except ImportError:
+            try:
+                import kokoro_onnx
+                from pathlib import Path
+                vocab = json.loads((Path(kokoro_onnx.__file__).parent / "config.json").read_text())["vocab"]
+            except Exception:
+                self.skipTest("kokoro-onnx not installed")
+        for word, ipa in lexicon.load().items():
+            unknown = {c for c in ipa if c not in vocab and c != " "}
+            self.assertFalse(unknown, f"{word}: {ipa} has sounds the voice can't say: {unknown}")
+
+    def test_checked_and_fixed_dont_overlap(self):
+        both = set(lexicon.load()) & lexicon.load_checked()
+        self.assertFalse(both, f"listed as fine and also given a fix: {both}")
+
+
+class Text(unittest.TestCase):
+    def test_years_and_money(self):
+        self.assertEqual(speakable("In 1905, $4.90 bought 3.5 pounds."),
+                         "In nineteen oh five, 4 dollars and 90 cents bought 3 point 5 pounds.")
+        self.assertEqual(speakable("the 1950s"), "The nineteen fifties")
+        self.assertEqual(speakable("Pope Leo XIV"), "Pope Leo the 14th")
+
+
+class Heteronyms(unittest.TestCase):
+    def test_noun_and_verb(self):
+        self.assertEqual([k for *_, k in choices("Officials suspect the driver.")], ["verb"])
+        self.assertEqual([k for *_, k in choices("Police arrested a suspect.")], ["noun"])
+        self.assertEqual([k for *_, k in choices("levels of lead in the water")], ["metal"])
+
+
+class Phonemes(unittest.TestCase):
+    def setUp(self):
+        try:
+            from kokoro_onnx.tokenizer import Tokenizer
+        except ImportError:
+            self.skipTest("kokoro-onnx not installed")
+        from voice_kit.phonemes import Phonemizer
+        self.ph = Phonemizer(Tokenizer().phonemize)
+
+    def test_fixes_apply_with_endings(self):
+        fix = lexicon.load()["Houthi"]
+        self.assertIn(fix + "z", self.ph.phonemes("The Houthis said."))
+
+    def test_app_entries_win(self):
+        from kokoro_onnx.tokenizer import Tokenizer
+        from voice_kit.phonemes import Phonemizer
+        ph = Phonemizer(Tokenizer().phonemize, extra={"Houthi": "hˈaʊθi"})
+        self.assertIn("hˈaʊθi", ph.phonemes("A Houthi leader."))
+
+
+if __name__ == "__main__":
+    unittest.main()

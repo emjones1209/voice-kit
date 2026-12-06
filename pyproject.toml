@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voice-kit"
+version = "0.1.0"
+description = "Shared text preparation and pronunciation fixes for apps that speak with the Kokoro voice"
+requires-python = ">=3.10"
+# Nothing for the text preparation and the lists. voice_kit.phonemes needs kokoro-onnx; voice_kit.check
+# needs phonemizer, espeakng-loader and cmudict. Each app pins those itself, matched to its voice.
+dependencies = []
+
+[tool.setuptools]
+packages = ["voice_kit"]
+
+[tool.setuptools.package-data]
+voice_kit = ["pronunciations.json", "pronunciations-checked.txt"]
