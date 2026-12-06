@@ -133,6 +133,7 @@ def old_states(t):
 def speakable(text):
     """Rewrite symbols and abbreviations the voice would otherwise read awkwardly."""
     text = re.sub(r"\bca\. (?=\d)", "circa ", text)   # "ca. 1807", before the year becomes words
+    text = re.sub(r"\bEst\. (?=\d)", "Established ", text)   # "Saint Paul's Church Est. 1838"
     # Years first, while counts still carry their commas ("1,839 people" is not a year).
     text = speak_years(text)
     # The voice treats a comma inside a number as a pause ("20,000" -> "twenty, zero zero zero").

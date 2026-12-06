@@ -52,6 +52,7 @@ class Text(unittest.TestCase):
         self.assertEqual(speakable("Collierville, Tenn., and Miss. Jones"), "Collierville, Tennessee, and Miss. Jones")
         self.assertEqual(speakable("Huntsville, Ala. The city"), "Huntsville, Alabama. The city")
         self.assertEqual(speakable("the 1850's"), "The eighteen fifties")
+        self.assertEqual(speakable("Baptist Church, Est. 1870."), "Baptist Church, Established eighteen seventy.")
 
 
 class Heteronyms(unittest.TestCase):
