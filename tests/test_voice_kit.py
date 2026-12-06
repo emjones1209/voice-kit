@@ -44,6 +44,15 @@ class Text(unittest.TestCase):
         self.assertEqual(speakable("the 1950s"), "The nineteen fifties")
         self.assertEqual(speakable("Pope Leo XIV"), "Pope Leo the 14th")
 
+    def test_abbreviations(self):
+        self.assertEqual(speakable("Built ca. 1807 by Wm. Garrison."), "Built circa eighteen oh seven by William Garrison.")
+        self.assertEqual(speakable("Brig. Gen. Lee and Maj. Gen. Hood"), "Brigadier General Lee and Major General Hood")
+        self.assertEqual(speakable("Mackey Airlines, Inc. The planes"), "Mackey Airlines, Incorporated. The planes")
+        self.assertEqual(speakable("1st Missouri Lt. Art., 2d Div."), "1st Missouri Light Artillery, 2nd Division.")
+        self.assertEqual(speakable("Collierville, Tenn., and Miss. Jones"), "Collierville, Tennessee, and Miss. Jones")
+        self.assertEqual(speakable("Huntsville, Ala. The city"), "Huntsville, Alabama. The city")
+        self.assertEqual(speakable("the 1850's"), "The eighteen fifties")
+
 
 class Heteronyms(unittest.TestCase):
     def test_noun_and_verb(self):

@@ -14,7 +14,18 @@ SCALE = r"(thousand|million|billion|trillion)"
 TITLES = {"Dr": "Doctor", "Gov": "Governor", "Sen": "Senator", "Rep": "Representative", "Lt": "Lieutenant",
           "Sgt": "Sergeant", "Capt": "Captain", "Col": "Colonel", "Adm": "Admiral", "Mt": "Mount", "Ft": "Fort",
           "Mrs": "Missus", "Mr": "Mister", "Ms": "Miz", "St": "Saint",
-          "Reps": "Representatives", "Sens": "Senators", "Govs": "Governors", "Drs": "Doctors"}
+          "Reps": "Representatives", "Sens": "Senators", "Govs": "Governors", "Drs": "Doctors",
+          "Maj": "Major", "Brig": "Brigadier", "Lieut": "Lieutenant", "Pvt": "Private", "Cpl": "Corporal",
+          "Cmdr": "Commander", "Rev": "Reverend", "Hon": "Honorable", "Pres": "President",
+          "Wm": "William", "Thos": "Thomas", "Geo": "George", "Chas": "Charles", "Jas": "James", "Benj": "Benjamin"}
+# Abbreviations said as words wherever they appear ("Ringling Bros.", "Withers' Div."). The full stop
+# stays where the abbreviation also ended the sentence.
+WORDS = {"Bros": "Brothers", "Inc": "Incorporated", "Mfg": "Manufacturing", "Div": "Division"}
+# Old-style state abbreviations ("Huntsville, Ala.", "28th Ill.") get spelled letter by letter.
+# "Miss." counts only after a comma, so "Miss. Jones" stays as it is.
+OLD_STATES = {"Ala": "Alabama", "Tenn": "Tennessee", "Ga": "Georgia", "Fla": "Florida", "Ky": "Kentucky",
+              "Miss": "Mississippi", "Ark": "Arkansas", "La": "Louisiana", "Va": "Virginia", "Ind": "Indiana",
+              "Ill": "Illinois"}
 # Units the voice would otherwise spell out letter by letter ("mph" -> "M P H").
 UNITS = [(r"(?<=\d)-mph\b", " mile-per-hour"), (r"\bmph\b", "miles per hour"), (r"\b(?:km/h|kph)\b", "kilometers per hour"), (r"\bmpg\b", "miles per gallon"),
          (r"(?<=\d) ?mm\b", " millimeter"), (r"(?<=\d) ?cm\b", " centimeters"), (r"(?<=\d) ?km\b", " kilometers"),
@@ -93,7 +104,7 @@ def speak_years(t):
     """The voice reads 1991 as "nineteen hundred ninety-one" and 1839 as "one thousand eight hundred..."."""
     t = re.sub(YEAR + r"[-–](\d\d)\b", lambda m: f"{m[1]} to {m[1][:2]}{m[2]}", t)   # 2025-26 season
     t = re.sub(YEAR + r"[-–]" + YEAR, r"\1 to \2", t)                                  # 1839-1852
-    t = re.sub(YEAR + r"s\b", lambda m: say_year(int(m[1]), decade=True), t)      # the 1950s
+    t = re.sub(YEAR + r"['’]?s\b", lambda m: say_year(int(m[1]), decade=True), t)  # the 1950s, the 1850's
     return re.sub(YEAR, lambda m: say_year(int(m[1])), t)
 
 
@@ -105,8 +116,23 @@ TIME_FOLLOWERS = "|".join(["Central", "Eastern", "Pacific", "Mountain", "CT", "E
                            "Jun", "Jul", "Aug", "Sept", "Sep", "Oct", "Nov", "Dec"])
 
 
+def expand(t, abbr, word):
+    """abbr. -> word, keeping the full stop where the abbreviation also ended the sentence."""
+    return re.sub(rf"\b{abbr}\.(?=(\s*$|\s+[A-Z\"“]))?", lambda m: word + ("." if m[1] is not None else ""), t)
+
+
+def old_states(t):
+    """"Collierville, Tenn." -> "Collierville, Tennessee."; "Miss." only after a comma."""
+    def state(m):
+        if m[2] == "Miss" and not m[1]:
+            return m[0]
+        return (m[1] or "") + OLD_STATES[m[2]] + ("." if m[4] in ("", '"', "“") or m[4].isupper() else "") + m[3]
+    return re.sub(rf"(,\s*)?\b({'|'.join(OLD_STATES)})\.(\s*)(?=(.?))", state, t)
+
+
 def speakable(text):
     """Rewrite symbols and abbreviations the voice would otherwise read awkwardly."""
+    text = re.sub(r"\bca\. (?=\d)", "circa ", text)   # "ca. 1807", before the year becomes words
     # Years first, while counts still carry their commas ("1,839 people" is not a year).
     text = speak_years(text)
     # The voice treats a comma inside a number as a pause ("20,000" -> "twenty, zero zero zero").
@@ -138,6 +164,13 @@ def speakable(text):
     t = re.sub(r"\b([A-Za-z0-9-]+)\.(com|org|net|gov|edu|io|ai|tv|news)\b", r"\1 dot \2", t)
     t = re.sub(r"\bvs\.", "versus", t)
     t = re.sub(r"\bGen\. ", "General ", t)
+    t = re.sub(r"\bLt\. Art\.", "Light Artillery", t)                         # "1st Missouri Lt. Art."
+    t = re.sub(r"\b(\d*[23])d\b", lambda m: ordinal(int(m[1])), t)             # old style: "2d Division"
+    t = re.sub(r"\b([A-Z][A-Za-z.'’]*) Co\.(?=(\s*$|\s+[A-Z\"“]))?", lambda m: f"{m[1]} Company" + ("." if m[2] is not None else ""), t)
+    t = re.sub(r"& Co\.(?=(\s*$|\s+[A-Z\"“]))?", lambda m: "& Company" + ("." if m[1] is not None else ""), t)
+    for abbr, word in WORDS.items():
+        t = expand(t, abbr, word)
+    t = old_states(t)
     t = re.sub(r",? Jr\.", " Junior", t)
     t = re.sub(r",? Sr\.", " Senior", t)
     for abbr, word in TITLES.items():
