@@ -30,6 +30,7 @@ Aelfwig
 Aermotor
 Aeroplex
 Aeterna
+AfD
 Affricanna
 Africatown
 Afrika
@@ -172,6 +173,7 @@ Ashcrest
 Ashlar
 Ashport
 Asteenahoofa
+Astrion
 Atagi
 Atawalia
 Atayde
@@ -385,6 +387,7 @@ Bongoland
 Booger
 Bookertown
 Bootsville
+Boozman
 Borchuck
 Borghini
 Borghinis
@@ -395,6 +398,7 @@ Bostick
 Bothwell
 Boudica
 Boudleaux
+Bouie
 Boulevard
 Bowlegs
 Bowlings
@@ -437,6 +441,7 @@ Broadcom
 Brodies
 bromeliads
 Brompton
+Brontanax
 Brookley
 Brookwood
 Browders
@@ -472,8 +477,8 @@ Burkville
 Burlesons
 Burndine
 Burneys
-burra
 Burra
+burra
 Burrall
 Burrell
 Burslem
@@ -541,6 +546,7 @@ Carabelle
 Carcaba
 Cardens
 Careyville
+Carina
 Caringer
 Carline
 Carlowville
@@ -889,8 +895,8 @@ Dearbon
 Deatsville
 DeBardeleben
 DeBary
-DeBerry
 Deberry
+DeBerry
 DeBow
 DeCaterina
 Decaturville
@@ -977,9 +983,10 @@ Doyles
 Doziers
 Dragonflies
 Dragonfly
-Dragoon
 dragoon
+Dragoon
 Dragoons
+Drapatyi
 Dreka
 Drish
 Driskel
@@ -1228,6 +1235,7 @@ Floridan
 Floridanos
 Floyville
 Flytech
+FOCUS
 Fogas
 Foghorn
 Folklife
@@ -1344,6 +1352,7 @@ Gilgal
 Gillaspies
 Gillun
 gins
+Gio
 Girlton
 Girty
 Gitlin
@@ -1502,8 +1511,8 @@ Hatchie
 Haulover
 Haversons
 Hawkin
-Hawkinsville
 HAWKINSVILLE
+Hawkinsville
 Hawkshaw
 Hayling
 Hayneville
@@ -1694,6 +1703,7 @@ Jae
 Jagua
 Jair
 Jaljulia
+Jamarion
 Jangi
 Jannus
 JASSM
@@ -1749,6 +1759,7 @@ Kaw
 Kazoola
 Kedge
 Keelon
+Keitenn
 Kel
 Kellyton
 Kemi
@@ -1796,8 +1807,9 @@ Knoxvillians
 Koinonia
 Kossie
 Kossola
-kraals
+Kostiantynivka
 Kraals
+kraals
 Kreissle
 Krewe
 Kritner
@@ -1814,8 +1826,8 @@ Ky
 Kyivstoner
 Kykers
 Kylen
-la
 La
+la
 Laager
 LaClede
 Lacon
@@ -1979,8 +1991,8 @@ mandolinist
 Manely
 Mangroves
 mankind
-manse
 Manse
+manse
 Mansford
 Manuel
 Manumission
@@ -2185,6 +2197,7 @@ Murphree
 Murrell
 Muscadine
 Mushait
+Mykhailo
 Mylrea
 NAACP
 Nacey
@@ -2271,6 +2284,7 @@ Nutbush
 NUTS
 NVIDIA
 Nyad
+Nyan
 Núñez
 O'Leno
 O'Neale
@@ -2282,11 +2296,11 @@ Oaklawn
 Oakleigh
 Oakside
 Oakview
-Obelisk
 obelisk
+Obelisk
 obelisks
-oceanarium
 Oceanarium
+oceanarium
 Ocheeseulga
 Ochisi
 Ochuse
@@ -2299,6 +2313,7 @@ Odenville
 Oelsner
 Oerting
 OF
+Ofcom
 Ogdon
 Ogren
 Ohathlockhouchy
@@ -2319,6 +2334,7 @@ Omlie
 Omosigho
 ongoing
 Onoqua
+onshoring
 onto
 Opa
 Opdycke
@@ -2390,11 +2406,12 @@ Pamelia
 Pansey
 Panzacola
 Papermaking
+Papuan
 Papy
 Paran
 Paranthropus
-Pararescueman
 pararescueman
+Pararescueman
 pararescuemen
 Parham
 Parkridge
@@ -2489,6 +2506,7 @@ Pittee
 Pittsview
 Placida
 Planeing
+planetariums
 Planing
 Plantersville
 plat
@@ -2525,8 +2543,8 @@ Precooler
 Prehistory
 Pren
 presbytery
-Pressmen
 pressmen
+Pressmen
 Prestwick
 preta
 Preussel
@@ -2540,11 +2558,11 @@ Probasco
 programmable
 Prohibition
 projectionist
-promenade
 Promenade
+promenade
 prospected
-protesters
 Protesters
+protesters
 Protohistoric
 protégé
 Prud
@@ -2561,8 +2579,8 @@ Pyongyang
 Qala
 Qayden
 Qiulae
-Quadrangle
 quadrangle
+Quadrangle
 quarried
 Quarryville
 quartered
@@ -2630,8 +2648,8 @@ researchers
 Researchers
 resistivity
 resource
-resources
 Resources
+resources
 retrial
 retributive
 retried
@@ -2722,8 +2740,8 @@ Salvatorian
 salvors
 Samburg
 SAN
-Sanatorium
 sanatorium
+Sanatorium
 Sanberg
 Sanctified
 Sandestin
@@ -2792,6 +2810,7 @@ Shadowlawn
 Shakett
 Shallows
 Shanghai
+Sharaa
 Shau
 Shaut
 Shavin
@@ -2877,6 +2896,7 @@ smoldered
 Smoothbore
 Snagboat
 Snakey
+SNAP
 Snark
 Sneads
 Sneadville
@@ -2997,6 +3017,7 @@ Sugarlands
 Sugarloaf
 Sugarmon
 Suggsville
+Sulawesi
 Sulligent
 Sultana
 Sumica
@@ -3022,11 +3043,12 @@ Swatting
 Sweetgum
 Sweett
 Swingles
-Syllabary
 syllabary
+Syllabary
 Synodical
 Synogogue
 Tabard
+Tahn
 Taiwan
 taka
 Takieddine
@@ -3061,6 +3083,7 @@ Tarique
 Tarklin
 Tarloon
 Tarrant
+Tarris
 tars
 Taskigi
 Tastee
@@ -3074,6 +3097,7 @@ Techdiver
 TECO
 Tedfords
 Tehran
+Tekever
 Telangana
 Telle
 Tellescopiis
@@ -3111,6 +3135,7 @@ Tierra
 Tiftonia
 TIGER
 Tigerbelles
+TikTok
 Tildenville
 timbered
 Timuquan
@@ -3296,6 +3321,7 @@ Vonore
 Vredenburgh
 Vrije
 Vultee
+Waax
 Wabassa
 Wachitokha
 Wacissa
@@ -3353,8 +3379,8 @@ Westmoreland
 Westview
 Westville
 Wever
-Wharves
 wharves
+Wharves
 Wheatlands
 Wheelocktown
 Whilldin
@@ -3405,6 +3431,7 @@ Wittel
 WNOX
 Woftoka
 Wolfpack
+Wolverines
 Womans
 Womens
 Wonderwood
@@ -3421,6 +3448,7 @@ Woodmont
 Woodmore
 Woodshop
 Woodville
+Woolworths
 Wootens
 Workboat
 WORKPLAY
