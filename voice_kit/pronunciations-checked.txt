@@ -1,6 +1,7 @@
 # Words the pronunciation check flagged that turned out to be said correctly.
 # voice_kit.check skips them. One word per line.
 Aaittafama
+Abbaye
 Abelardo
 Aberfoil
 Abiaka
@@ -27,6 +28,7 @@ ADECA
 Adelia
 Aderholdt
 Adhanom
+Adhikari
 Adrien
 Aelfwig
 Aermotor
@@ -266,7 +268,9 @@ Baranoff
 Baratz
 Barberville
 Barboro
+Bardhaman
 Baric
+Barič
 Barkai
 Barksdales
 Barracoon
@@ -332,6 +336,7 @@ Belvoir
 Bemberg
 Bendelow
 Benevola
+Bengal
 Bennettsville
 Beret
 Beriah
@@ -498,8 +503,8 @@ Burkville
 Burlesons
 Burndine
 Burneys
-Burra
 burra
+Burra
 Burrall
 Burrell
 Burslem
@@ -654,6 +659,7 @@ Chatahospeee
 Chatom
 Chattachoochee
 Chattah
+Chauna
 Chavez
 Cheekwood
 Chekaika
@@ -732,6 +738,7 @@ Clovercroft
 Cloverdale
 Cloverlands
 Clydeton
+Coalfields
 Coalminer
 Coalmont
 Coastguardsmen
@@ -885,8 +892,8 @@ Cyberattacks
 Cybersecurity
 Cycad
 Cycadia
-cyclone
 Cyclone
+cyclone
 Cygnets
 cypresses
 d'Eimar
@@ -1015,8 +1022,8 @@ Doyles
 Doziers
 Dragonflies
 Dragonfly
-Dragoon
 dragoon
+Dragoon
 Dragoons
 Drapatyi
 Dreka
@@ -1137,8 +1144,8 @@ Emuckfau
 Emuckfaw
 Encanchata
 Encanto
-Endurance
 endurance
+Endurance
 engage
 engaged
 engagement
@@ -1193,6 +1200,7 @@ Ewingville
 examinees
 exclave
 excursions
+exhume
 fabricatum
 Fahrmann
 Failetown
@@ -1249,11 +1257,13 @@ Fickles
 Ficus
 Fiddlin
 Fikestown
+finale
 Fincastle
 FIRE
 Firebase
 Firemark
 Firescald
+Firment
 FISA
 Fishbed
 Fishdam
@@ -1274,6 +1284,7 @@ Floridan
 Floridanos
 Floyville
 Flytech
+Flytrex
 FOCUS
 Fogas
 Foghorn
@@ -1360,8 +1371,8 @@ gapped
 Gardendale
 Gardenhires
 Garrisons
-gaseous
 Gaseous
+gaseous
 Gasparilla
 Gatehouse
 Gatepost
@@ -1502,8 +1513,8 @@ Gérard
 Haardt
 Haast
 HABS
-Hacienda
 hacienda
+Hacienda
 Hackleburg
 hadjo
 Hadnott
@@ -1582,6 +1593,7 @@ Henagar
 Henck
 Hendersonville
 Hendrickville
+Hengam
 Heningburg
 Hennesy
 Henrys
@@ -1831,6 +1843,7 @@ Kharkiv
 Khobar
 Kiehnel
 Kiels
+Kierra
 Kiffin
 Kikon
 Kildare
@@ -1891,8 +1904,8 @@ lah
 Lairdland
 Lakenheath
 Lambuth
-lamolithic
 Lamolithic
+lamolithic
 Lanark
 Landbridge
 Landerdale
@@ -1934,6 +1947,7 @@ Lentzville
 Leonards
 Leopoldville
 Lesters
+Letlow
 Letton
 Levacher
 Levallois
@@ -1996,8 +2010,8 @@ louvered
 Louvin
 Loval
 Lovedale
-loveliest
 Loveliest
+loveliest
 Loveman
 Loveville
 Loxley
@@ -2170,6 +2184,7 @@ Mideast
 Midfield
 Miflin
 Mignon
+Miguez
 Mikhail
 Mikie
 Millbrook
@@ -2367,11 +2382,11 @@ Oaklawn
 Oakleigh
 Oakside
 Oakview
-obelisk
 Obelisk
+obelisk
 obelisks
-Oceanarium
 oceanarium
+Oceanarium
 Ocheeseulga
 Ochisi
 Ochuse
@@ -2403,6 +2418,7 @@ Oluale
 Omicron
 Omlie
 Omosigho
+Ondas
 ongoing
 Onoqua
 onshoring
@@ -2496,6 +2512,7 @@ Parmly
 Parramore
 Parrottsville
 Paržine
+Paschim
 Pasco
 pastored
 Pastorium
@@ -2639,8 +2656,8 @@ projectionist
 Promenade
 promenade
 prospected
-Protesters
 protesters
+Protesters
 Protohistoric
 protégé
 Prud
@@ -2658,8 +2675,8 @@ Qala
 Qayden
 Qiulae
 quadcopter
-quadrangle
 Quadrangle
+quadrangle
 quarried
 Quarryville
 quartered
@@ -2667,6 +2684,7 @@ Quasi
 Quercus
 Quetta
 Quietdale
+Quintarious
 Quinton
 Quonset
 Rabbeth
@@ -2692,8 +2710,8 @@ Rawlingsville
 Readyville
 rebounds
 reburied
-Recompression
 recompression
+Recompression
 Recordhunter
 recrossed
 Reddicks
@@ -2729,8 +2747,8 @@ researchers
 Researchers
 resistivity
 resource
-resources
 Resources
+resources
 retrial
 retributive
 retried
@@ -2815,6 +2833,7 @@ SAIL
 Sakhnin
 Salame
 Salamototo
+Salman
 saltwater
 Saltworks
 Saluda
@@ -2822,8 +2841,8 @@ Salvatorian
 salvors
 Samburg
 SAN
-sanatorium
 Sanatorium
+sanatorium
 Sanberg
 Sanctified
 Sandestin
@@ -2847,6 +2866,7 @@ Sawfish
 Sawney
 Sawpit
 Sawyer
+Sayin
 Scarboro
 Scarboroughs
 Scarritt
@@ -2927,6 +2947,7 @@ Shorterville
 Shottsville
 Shouns
 Shrike
+Shuaiba
 Shuang
 Shuffleboard
 Shuwei
@@ -3130,6 +3151,7 @@ Suplee
 Surfboat
 Surfside
 Sustainment
+Suvendu
 SWAC
 Swarmbotics
 Swarmer
@@ -3266,6 +3288,7 @@ Topside
 Toqua
 tormented
 Toulon
+Toure
 Towhead
 Townsite
 Trabue
@@ -3412,6 +3435,7 @@ Vickery
 VICTORY
 Vida
 Viduta
+Vigen
 VIII
 Vilano
 Vinemont
@@ -3490,8 +3514,8 @@ Westmoreland
 Westview
 Westville
 Wever
-wharves
 Wharves
+wharves
 Wheatlands
 Wheelocktown
 Whilldin
