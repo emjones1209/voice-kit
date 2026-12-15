@@ -224,6 +224,7 @@ Avandale
 Averiett
 Avero
 Averyville
+Avigdor
 Avillan
 Avincis
 Avoca
@@ -300,6 +301,7 @@ Bayfront
 Bayport
 Bayshore
 Bayview
+Bazant
 Beachboro
 Beachville
 Beachway
@@ -414,6 +416,7 @@ Borchuck
 Borghini
 Borghinis
 Bortree
+Bosanek
 Bosphorus
 Bosporous
 Bostick
@@ -676,6 +679,7 @@ Childersburg
 Chillman
 Chimneytop
 Chinaberry
+Chinakuri
 Chindit
 Chindits
 Chinmoy
@@ -892,8 +896,8 @@ Cyberattacks
 Cybersecurity
 Cycad
 Cycadia
-Cyclone
 cyclone
+Cyclone
 Cygnets
 cypresses
 d'Eimar
@@ -1348,6 +1352,7 @@ Fungo
 Funiak
 Furbringer
 Furquim
+Furys
 Fusihatchi
 Fuzzard
 Félix
@@ -1371,8 +1376,8 @@ gapped
 Gardendale
 Gardenhires
 Garrisons
-Gaseous
 gaseous
+Gaseous
 Gasparilla
 Gatehouse
 Gatepost
@@ -1813,6 +1818,7 @@ Kainerugaba
 Kalmia
 Kanapaha
 Kapassa
+Kapot
 Kara
 Karlet
 Karsner
@@ -1840,6 +1846,7 @@ Kham
 Khamis
 Khanna
 Kharkiv
+Kharsaah
 Khobar
 Kiehnel
 Kiels
@@ -2068,8 +2075,8 @@ Mandrella
 Manely
 Mangroves
 mankind
-Manse
 manse
+Manse
 Mansford
 Manuel
 Manumission
@@ -2177,6 +2184,7 @@ Metcalfe
 Metham
 Methodists
 Metreweli
+Metuktire
 Micco
 Midden
 Middens
@@ -2277,6 +2285,7 @@ Murfree
 Murfreesboro
 Murphree
 Murrell
+Murrill
 Muscadine
 Mushait
 Muslim
@@ -2330,6 +2339,7 @@ NewsHour
 Newspoll
 Newtonville
 Ngongba
+Nhinore
 Niceville
 NICHOLAS
 Nickajack
@@ -2339,6 +2349,7 @@ Ninemile
 Nipah
 Nisbit
 Nisset
+Nithya
 Nittaw
 Niuyaka
 NOAA
@@ -2370,6 +2381,7 @@ Nutbush
 NUTS
 NVIDIA
 Nyad
+Nyala
 Nyan
 Núñez
 O'Leno
@@ -2382,11 +2394,11 @@ Oaklawn
 Oakleigh
 Oakside
 Oakview
-Obelisk
 obelisk
+Obelisk
 obelisks
-oceanarium
 Oceanarium
+oceanarium
 Ocheeseulga
 Ochisi
 Ochuse
@@ -2555,6 +2567,7 @@ Perring
 Perryman
 Perrys
 Perryville
+pervasively
 Peskov
 Pesthouse
 Pestilences
@@ -2656,8 +2669,8 @@ projectionist
 Promenade
 promenade
 prospected
-protesters
 Protesters
+protesters
 Protohistoric
 protégé
 Prud
@@ -2749,6 +2762,7 @@ resistivity
 resource
 Resources
 resources
+resubscribe
 retrial
 retributive
 retried
@@ -2778,6 +2792,7 @@ Riversburg
 Riverview
 Riverwalk
 Riveter
+Riwi
 ROAD
 Roamin
 Roarers
@@ -2922,6 +2937,7 @@ Sheave
 Shebra
 Shehbaz
 Sheikh
+Sheinbaum
 Shelbridge
 Shelfer
 Shellmound
@@ -2936,8 +2952,8 @@ Shipwrecks
 Shishinden
 Shiyan
 Sho
-Shoal
 shoal
+Shoal
 shoaling
 Shockly
 Shofners
@@ -3108,6 +3124,7 @@ Stonemason
 Strathmore
 Stratofortress
 Stratojet
+Stratolaunch
 Streetcars
 Stringbean
 Stringtown
@@ -3160,8 +3177,8 @@ Swatting
 Sweetgum
 Sweett
 Swingles
-Syllabary
 syllabary
+Syllabary
 Synodical
 Synogogue
 Tabard
@@ -3191,8 +3208,8 @@ Tampary
 Tanasi
 Tanbark
 Tanganyika
-tannery
 Tannery
+tannery
 Tansi
 Tantie
 Tanyard
@@ -3359,8 +3376,8 @@ Umeozulu
 Unassigned
 uncarved
 Unconquered
-Uncrewed
 uncrewed
+Uncrewed
 Undurraga
 UNESCO
 unexamined
@@ -3495,6 +3512,7 @@ WAVES
 Waycross
 Wayles
 Wayshawn
+weaponized
 Weddel
 Welaka
 Welbornville
@@ -3546,6 +3564,7 @@ Willanocha
 Williamsville
 Willstown
 Wilmon
+Wilsbach
 Wilsons
 Wilsonville
 Wimico
@@ -3617,6 +3636,7 @@ Yessoufou
 Yih
 Yoakley
 Yorkville
+Yormark
 Youngbloods
 Younge
 Youngsville
