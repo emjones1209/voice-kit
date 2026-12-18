@@ -103,6 +103,7 @@ Alvis
 Alvord
 Alzana
 Amandinus
+Ambrey
 Ambrister
 Ambro
 Amentum
@@ -269,8 +270,8 @@ Balochistan
 Bama
 BamaOnLine
 Bamma
-Bandshell
 bandshell
+Bandshell
 Baradat
 Baranoff
 Baratz
@@ -515,8 +516,8 @@ Burkville
 Burlesons
 Burndine
 Burneys
-burra
 Burra
+burra
 Burrall
 Burrell
 Burslem
@@ -844,6 +845,7 @@ Counry
 Cours
 coursed
 Courtview
+Covid
 Cowanstown
 Cowcreel
 Cowford
@@ -1175,8 +1177,8 @@ Enitachopko
 Enon
 enslavers
 Enslens
-Entrenchments
 entrenchments
+Entrenchments
 Entrepreneurs
 Eosary
 Epsibeth
@@ -1338,6 +1340,7 @@ Franz
 François
 Frascati
 Fraterville
+Fredericton
 Fredonia
 Fredonias
 Freedmen
@@ -1444,6 +1447,7 @@ Glenraven
 Glenrock
 Gliddon
 Glodean
+Glossip
 Glovers
 glyphosate
 Godert
@@ -1534,8 +1538,8 @@ Gérard
 Haardt
 Haast
 HABS
-Hacienda
 hacienda
+Hacienda
 Hackleburg
 hadjo
 Hadnott
@@ -1588,6 +1592,7 @@ Hawkin
 Hawkinsville
 HAWKINSVILLE
 Hawkshaw
+hawt
 HAYI
 Hayling
 Hayneville
@@ -1726,7 +1731,9 @@ Illini
 Ilovik
 Immaculate
 Immokalee
+implementer
 Impresaria
+incantation
 incursion
 incursions
 Ind
@@ -1902,8 +1909,8 @@ Kospi
 Kossie
 Kossola
 Kostiantynivka
-Kraals
 kraals
+Kraals
 KrateoSky
 kratom
 Kreissle
@@ -2233,6 +2240,7 @@ Milltown
 Millville
 mimeographed
 Minembwe
+MINERVA
 Minglewood
 Minkton
 Minvilla
@@ -2329,6 +2337,7 @@ Nagirroc
 Naillon
 Naillontown
 Najaf
+Najd
 Nakanawa
 Nami
 Nanatlugunyi
@@ -2423,8 +2432,8 @@ Oaklawn
 Oakleigh
 Oakside
 Oakview
-Obelisk
 obelisk
+Obelisk
 obelisks
 oceanarium
 Oceanarium
@@ -2704,8 +2713,8 @@ projectionist
 Promenade
 promenade
 prospected
-protesters
 Protesters
+protesters
 Protohistoric
 protégé
 Prud
@@ -2747,6 +2756,7 @@ Railsplitters
 rainforest
 Rainsville
 Rakkasan
+Ramla
 Ramped
 Ranae
 Rane
@@ -2759,8 +2769,8 @@ Rawlingsville
 Readyville
 rebounds
 reburied
-recompression
 Recompression
+recompression
 Recordhunter
 recrossed
 Reddicks
@@ -2796,8 +2806,8 @@ researchers
 Researchers
 resistivity
 resource
-Resources
 resources
+Resources
 resubscribe
 retrial
 retributive
@@ -2896,8 +2906,8 @@ Salvatorian
 salvors
 Samburg
 SAN
-Sanatorium
 sanatorium
+Sanatorium
 Sanberg
 Sanctified
 Sandestin
@@ -3049,6 +3059,7 @@ Slaveholders
 Slavia
 sloops
 Slossfield
+Slotkin
 Smally
 Smarden
 Smaw
@@ -3235,6 +3246,7 @@ Talahloka
 Talasse
 Tali
 Talimali
+talismans
 Tallaseehatchee
 Tallassee
 Tallasseehatchee
@@ -3250,8 +3262,8 @@ Tampary
 Tanasi
 Tanbark
 Tanganyika
-tannery
 Tannery
+tannery
 Tansi
 Tantie
 Tanyard
@@ -3419,8 +3431,8 @@ Umeozulu
 Unassigned
 uncarved
 Unconquered
-Uncrewed
 uncrewed
+Uncrewed
 Undurraga
 UNESCO
 unexamined
@@ -3576,8 +3588,8 @@ Westmoreland
 Westview
 Westville
 Wever
-Wharves
 wharves
+Wharves
 Wheatlands
 Wheelocktown
 Whilldin
