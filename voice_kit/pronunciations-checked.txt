@@ -131,6 +131,7 @@ Anshei
 Antalya
 Anthia
 Anthropic
+Anthuannet
 anticomunista
 Antifascist
 Antipiracy
@@ -516,8 +517,8 @@ Burkville
 Burlesons
 Burndine
 Burneys
-Burra
 burra
+Burra
 Burrall
 Burrell
 Burslem
@@ -845,6 +846,7 @@ Counry
 Cours
 coursed
 Courtview
+Covarón
 Covid
 Cowanstown
 Cowcreel
@@ -977,6 +979,7 @@ Delray
 DeMarcay
 Demens
 Dementyev
+Denali
 dengue
 Denys
 Deontay
@@ -1042,13 +1045,14 @@ Doyles
 Doziers
 Dragonflies
 Dragonfly
-dragoon
 Dragoon
+dragoon
 Dragoons
 Drapatyi
 Dreka
 Drish
 Driskel
+Dronebuster
 DRONELIFE
 DroneXL
 drovers
@@ -1190,6 +1194,7 @@ erred
 Ersoy
 Escadrille
 escorting
+Escoural
 Eskind
 Eslava
 Espanas
@@ -1395,12 +1400,13 @@ gapped
 Gardendale
 Gardenhires
 Garrisons
-gaseous
 Gaseous
+gaseous
 Gasparilla
 Gatehouse
 Gatepost
 Gateposts
+Gateside
 Gatesville
 Gatlinburg
 Gato
@@ -1518,6 +1524,7 @@ Gruetli
 Guacara
 Guana
 Guangxi
+Guantanamo
 Guaranty
 Guardhouse
 Guerreri
@@ -1569,6 +1576,7 @@ Hanlan
 Hanoi
 Hanserd
 Hansontown
+Hanwha
 Harchertown
 Hardscuffle
 Haricon
@@ -1909,8 +1917,8 @@ Kospi
 Kossie
 Kossola
 Kostiantynivka
-kraals
 Kraals
+kraals
 KrateoSky
 kratom
 Kreissle
@@ -1941,8 +1949,8 @@ lah
 Lairdland
 Lakenheath
 Lambuth
-lamolithic
 Lamolithic
+lamolithic
 Lanark
 Landbridge
 Landerdale
@@ -2106,8 +2114,8 @@ Mandrella
 Manely
 Mangroves
 mankind
-manse
 Manse
+manse
 Mansford
 Manuel
 Manumission
@@ -2238,6 +2246,7 @@ Millry
 Millsbury
 Milltown
 Millville
+Miluska
 mimeographed
 Minembwe
 MINERVA
@@ -2432,11 +2441,11 @@ Oaklawn
 Oakleigh
 Oakside
 Oakview
-obelisk
 Obelisk
+obelisk
 obelisks
-oceanarium
 Oceanarium
+oceanarium
 Ocheeseulga
 Ochisi
 Ochuse
@@ -2552,8 +2561,8 @@ Papy
 papyrus
 Paran
 Paranthropus
-pararescueman
 Pararescueman
+pararescueman
 pararescuemen
 Parham
 Parkridge
@@ -2647,6 +2656,7 @@ Pinito
 Pinos
 Pinthlocco
 Pintlala
+PIRG
 Pisgah
 Pistorius
 Pittee
@@ -2670,6 +2680,7 @@ POLITICO
 Polkville
 Pollinator
 Polyclinic
+Polymarket
 Pompei
 Poro
 Portavant
@@ -2695,8 +2706,8 @@ Precooler
 Prehistory
 Pren
 presbytery
-pressmen
 Pressmen
+pressmen
 Prestwick
 preta
 Preussel
@@ -2710,8 +2721,8 @@ Probasco
 programmable
 Prohibition
 projectionist
-Promenade
 promenade
+Promenade
 prospected
 Protesters
 protesters
@@ -2729,11 +2740,12 @@ Pusser
 Pyburns
 Pyongyang
 Qala
+Qalqilya
 Qayden
 Qiulae
 quadcopter
-Quadrangle
 quadrangle
+Quadrangle
 quarried
 Quarryville
 quartered
@@ -2806,8 +2818,8 @@ researchers
 Researchers
 resistivity
 resource
-resources
 Resources
+resources
 resubscribe
 retrial
 retributive
@@ -2828,6 +2840,7 @@ Ridgedale
 Ridgepost
 Ridleys
 Riggles
+Rimoin
 Rinderknecht
 Ringlings
 Rippa
@@ -2898,6 +2911,7 @@ SAIL
 Sakhnin
 Salame
 Salamototo
+Salfit
 Salman
 saltwater
 Saltworks
@@ -2906,8 +2920,8 @@ Salvatorian
 salvors
 Samburg
 SAN
-sanatorium
 Sanatorium
+sanatorium
 Sanberg
 Sanctified
 Sandestin
@@ -3003,8 +3017,8 @@ Shipwrecks
 Shishinden
 Shiyan
 Sho
-Shoal
 shoal
+Shoal
 shoaling
 Shockly
 Shofners
@@ -3094,6 +3108,7 @@ Songdowon
 Sonia
 Sonnentag
 Sonnie
+Sooknanan
 Sopha
 Sorby
 Sorosis
@@ -3222,6 +3237,7 @@ Surfside
 Sustainment
 Suvendu
 SWAC
+Swancott
 Swarmbotics
 Swarmer
 Swartburg
@@ -3229,8 +3245,8 @@ Swatting
 Sweetgum
 Sweett
 Swingles
-Syllabary
 syllabary
+Syllabary
 Synodical
 Synogogue
 Tabard
@@ -3394,6 +3410,7 @@ Truckin
 Trueman
 Trussville
 Trysting
+Tubas
 Tuckahoe
 Tuckers
 Tuckose
@@ -3431,8 +3448,8 @@ Umeozulu
 Unassigned
 uncarved
 Unconquered
-uncrewed
 Uncrewed
+uncrewed
 Undurraga
 UNESCO
 unexamined
@@ -3533,6 +3550,7 @@ Wachitokha
 Wacissa
 Wadjet
 Wadsworths
+Wafa
 Wagarville
 Wahnish
 Wahoo
@@ -3588,8 +3606,8 @@ Westmoreland
 Westview
 Westville
 Wever
-wharves
 Wharves
+wharves
 Wheatlands
 Wheelocktown
 Whilldin
@@ -3721,6 +3739,7 @@ Zhipu
 Zibart
 Zimco
 Zinszer
+Zipline
 Zippin
 Zoldan
 Zolfo
