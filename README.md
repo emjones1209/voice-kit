@@ -5,7 +5,7 @@ Shared speech preparation for apps that read text aloud with the open-source
 the voice should say, and keeps one growing list of pronunciation fixes that every app benefits from.
 
 Used by:
-- **The Morning Curator** (`emjones1209/news-currerator`): the daily news podcast.
+- **The Morning Curator** (`emjones1209/news-curator`): the daily news podcast.
 - **The history marker map** (`emjones1209/historyproject`): Drive mode reads markers aloud.
 
 ## What's here

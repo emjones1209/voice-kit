@@ -1,7 +1,7 @@
 # voice-kit
 
 Shared speech preparation and pronunciation fixes for two apps: The Morning Curator
-(`emjones1209/news-currerator`) and the history marker map (`emjones1209/historyproject`).
+(`emjones1209/news-curator`) and the history marker map (`emjones1209/historyproject`).
 Read README.md first.
 
 - Both apps build from `main` and pick up whatever is there, so keep `main` working:
