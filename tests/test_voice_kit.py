@@ -46,6 +46,14 @@ class Text(unittest.TestCase):
         self.assertEqual(speakable("M1841 Mountain Howitzer"), "M eighteen forty-one Mountain Howitzer")
         self.assertEqual(speakable("Pope Leo XIV"), "Pope Leo the 14th")
 
+    def test_dollar_or_dollars(self):
+        self.assertEqual(speakable("a $10 million contract"), "A 10 million dollar contract")
+        self.assertEqual(speakable("a $6.7 million seed round"), "A 6 point 7 million dollar seed round")
+        self.assertEqual(speakable("about $396 million more"), "About 396 million dollars more")
+        self.assertEqual(speakable("$6.3 billion stolen in"), "6 point 3 billion dollars stolen in")
+        self.assertEqual(speakable("$8 million each"), "8 million dollars each")
+        self.assertEqual(speakable("$443 million through 2028"), "443 million dollars through twenty twenty-eight")
+
     def test_abbreviations(self):
         self.assertEqual(speakable("Built ca. 1807 by Wm. Garrison."), "Built circa eighteen oh seven by William Garrison.")
         self.assertEqual(speakable("Brig. Gen. Lee and Maj. Gen. Hood"), "Brigadier General Lee and Major General Hood")

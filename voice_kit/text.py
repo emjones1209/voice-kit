@@ -11,6 +11,13 @@ MONTHS = {"Jan.": "January", "Feb.": "February", "Aug.": "August", "Sept.": "Sep
 MONTH_NAMES = ["January", "February", "March", "April", "May", "June", "July", "August",
                "September", "October", "November", "December"]
 SCALE = r"(thousand|million|billion|trillion)"
+# Words after "$10 million" that show it's an amount ("dollars"), not a noun's modifier ("dollar").
+NOT_A_NOUN = "|".join("""in of to for and or a an the from over worth with on by at as into onto
+    through toward towards per each apiece more less than plus this that these those last next since
+    after before until when while which who whom so but if is was were are be been will would could
+    should can may has have had said says online earlier already this yet too back up down off
+    against between among across during under within without including using compared stolen taken
+    spent paid lost owed won given locally annually nationally overall""".split())
 TITLES = {"Dr": "Doctor", "Gov": "Governor", "Sen": "Senator", "Rep": "Representative", "Lt": "Lieutenant",
           "Sgt": "Sergeant", "Capt": "Captain", "Col": "Colonel", "Adm": "Admiral", "Mt": "Mount", "Ft": "Fort",
           "Mrs": "Missus", "Mr": "Mister", "Ms": "Miz", "St": "Saint",
@@ -143,7 +150,10 @@ def speakable(text):
     # The voice treats a comma inside a number as a pause ("20,000" -> "twenty, zero zero zero").
     t = re.sub(r"(?<=\d),(?=\d{3}(?!\d))", "", text)
     # "$10 billion lawsuit" -> "10 billion dollar lawsuit", but "$20 billion in goods" -> "dollars".
-    t = re.sub(rf"\$(\d[\d,.]*)\s+{SCALE}(?=\s+(?!(?:in|of|to|for|and|a|an|the|from|over|worth|with|on|by|or)\b)[a-z])",
+    # Only a noun after the amount takes "dollar": not a small word ("$396 million more", "$8 million
+    # each", "$189 million when"), a past participle ("$6.3 billion stolen", "$1 billion linked to";
+    # "seed", "need" and "bed" are nouns) or an adverb ("$2 million locally").
+    t = re.sub(rf"\$(\d[\d,.]*)\s+{SCALE}(?=\s+(?!(?:{NOT_A_NOUN})\b|[a-z]{{2,}}[a-df-z]ed\b)[a-z])",
                r"\1 \2 dollar", t)
     t = re.sub(rf"\$(\d[\d,.]*)\s+{SCALE}", r"\1 \2 dollars", t)                 # $249 million
     t = re.sub(r"\((\d+)-(\d+)(?:, (\d+)-(\d+)(?: ([A-Z][A-Za-z0-9-]+))?)?\)",     # (5-2, 3-2 SEC)
