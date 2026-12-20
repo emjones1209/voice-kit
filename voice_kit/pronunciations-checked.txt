@@ -72,6 +72,7 @@ Alchua
 Alcoa
 Aleksandar
 Alena
+Alexandre
 Algood
 algorithm
 ALGOtraffic
@@ -170,6 +171,7 @@ Armelle
 armorer
 Arna
 Arnett
+Arnhem
 Arnould
 Arpen
 Arquebus
@@ -269,6 +271,7 @@ Ballfield
 ballplayers
 Balochistan
 Bama
+BamaOnline
 BamaOnLine
 Bamma
 bandshell
@@ -282,6 +285,7 @@ Bardhaman
 Baric
 Barič
 Barkai
+Barkate
 Barksdales
 Barracoon
 Barrancas
@@ -481,6 +485,7 @@ Broadcom
 Brodies
 bromeliads
 Brompton
+Bronces
 Brontanax
 Brookley
 Brookwood
@@ -505,6 +510,7 @@ Bulgari
 Bullitt
 Bumby
 Bunia
+Bunions
 Bunkhouse
 Burcham
 Burchitta
@@ -804,6 +810,7 @@ Congolese
 congratulated
 Congregationalists
 congressional
+Conor
 Conquistador
 Consortium
 conspicuity
@@ -951,8 +958,8 @@ Dearbon
 Deatsville
 DeBardeleben
 DeBary
-DeBerry
 Deberry
+DeBerry
 DeBow
 DeCaterina
 Decaturville
@@ -1035,6 +1042,7 @@ Dool
 Doone
 doorknobs
 Dorrit
+Dosimetry
 Doublehead
 Doubleheads
 Doughty
@@ -1045,8 +1053,8 @@ Doyles
 Doziers
 Dragonflies
 Dragonfly
-Dragoon
 dragoon
+Dragoon
 Dragoons
 Drapatyi
 Dreka
@@ -1545,8 +1553,8 @@ Gérard
 Haardt
 Haast
 HABS
-hacienda
 Hacienda
+hacienda
 Hackleburg
 hadjo
 Hadnott
@@ -1849,15 +1857,18 @@ Justiss
 Jyden
 Kaani
 Kaeden
+Kahana
 Kainerugaba
 Kalmia
 Kanapaha
 Kapassa
 Kapot
 Kara
+Karak
 Karlet
 Karsner
 Kaw
+Kaytrina
 Kazoola
 Kedge
 Keelon
@@ -1870,6 +1881,7 @@ Kenners
 Kenseth
 Kents
 Kentuck
+Kerk
 Ketchall
 Kettlefoot
 Keyboardist
@@ -1882,6 +1894,7 @@ Khamis
 Khanna
 Kharkiv
 Kharsaah
+Khazeen
 Khobar
 Kiehnel
 Kiels
@@ -1982,6 +1995,7 @@ Leftwich
 Legget
 Legoland
 Leisey
+leisurely
 Leitus
 Lella
 Lemert
@@ -2055,8 +2069,8 @@ louvered
 Louvin
 Loval
 Lovedale
-Loveliest
 loveliest
+Loveliest
 Loveman
 Loveville
 Loxley
@@ -2104,6 +2118,7 @@ Malachi
 Malbis
 Maldivian
 Mallalieu
+Manabí
 Manacks
 Manalapan
 Manasota
@@ -2122,6 +2137,7 @@ Manumission
 Manush
 Maplesville
 Mapleton
+Mapocho
 Marckalia
 Mardisville
 Marduk
@@ -2132,6 +2148,8 @@ Marguette
 Marinelife
 Markinsom
 marl
+Marseille
+Marseille's
 Marshalldale
 Martans
 Marugg
@@ -2147,6 +2165,7 @@ masquerades
 MASSACHUSETTS
 Massengales
 mastodons
+Matan
 Matanzas
 Matassini
 Mattivi
@@ -2390,6 +2409,8 @@ Niceville
 NICHOLAS
 Nickajack
 Nicotoon
+Nicu
+Nieuwe
 Nimroz
 Ninemile
 Nipah
@@ -2441,8 +2462,8 @@ Oaklawn
 Oakleigh
 Oakside
 Oakview
-Obelisk
 obelisk
+Obelisk
 obelisks
 Oceanarium
 oceanarium
@@ -2494,6 +2515,7 @@ Ordeman
 Orgain
 organising
 ORINS
+Oris
 Orlinda
 orné
 Orpo
@@ -2542,6 +2564,7 @@ Padre
 Palantir
 Paleoindian
 Paleolithic
+Paleopathology
 Palica
 Palings
 Palladian
@@ -2564,6 +2587,7 @@ Paranthropus
 Pararescueman
 pararescueman
 pararescuemen
+Paratransit
 Parham
 Parkridge
 Parksville
@@ -2724,8 +2748,8 @@ projectionist
 promenade
 Promenade
 prospected
-Protesters
 protesters
+Protesters
 Protohistoric
 protégé
 Prud
@@ -2756,12 +2780,14 @@ Quetta
 Quietdale
 Quintarious
 Quinton
+Quisha
 Quonset
 Rabbeth
 racehorses
 Racheff
 Racoon
 Radiocarbon
+Rafaschieri
 Raht
 Raia
 Railsplitters
@@ -2794,6 +2820,7 @@ Reedbrake
 Reedtown
 Reelfoot
 Reeltown
+reenlistment
 Refoundation
 regattas
 Reinhardts
@@ -2903,6 +2930,7 @@ Rwanda
 Ryals
 Ryland
 Rymers
+République
 Sabih
 Sadie
 Sagamore
@@ -2920,8 +2948,8 @@ Salvatorian
 salvors
 Samburg
 SAN
-Sanatorium
 sanatorium
+Sanatorium
 Sanberg
 Sanctified
 Sandestin
@@ -2957,6 +2985,7 @@ Scharnberg
 Schengen
 Schlarbaum
 Schrieffer
+Schroedter
 Scimitar
 Scobie
 SCOPE
@@ -2983,6 +3012,7 @@ Semper
 sequenced
 Serang
 Serenola
+Serhiy
 Serpentarium
 Sesquicentennial
 Setts
@@ -3017,8 +3047,8 @@ Shipwrecks
 Shishinden
 Shiyan
 Sho
-shoal
 Shoal
+shoal
 shoaling
 Shockly
 Shofners
@@ -3099,6 +3129,7 @@ socials
 Socrum
 Sodality
 Soddy
+Sofi
 Sofia
 Solite
 Sollner
@@ -3245,8 +3276,8 @@ Swatting
 Sweetgum
 Sweett
 Swingles
-syllabary
 Syllabary
+syllabary
 Synodical
 Synogogue
 Tabard
@@ -3270,6 +3301,7 @@ Tallauhassee
 Talmedge
 Talome
 Talquin
+Talty
 Talucah
 Tamathli
 Tampania
@@ -3278,8 +3310,8 @@ Tampary
 Tanasi
 Tanbark
 Tanganyika
-Tannery
 tannery
+Tannery
 Tansi
 Tantie
 Tanyard
@@ -3448,8 +3480,8 @@ Umeozulu
 Unassigned
 uncarved
 Unconquered
-Uncrewed
 uncrewed
+Uncrewed
 Undurraga
 UNESCO
 unexamined
@@ -3482,6 +3514,7 @@ upstate
 upstream
 Uriah
 urns
+Uruguay
 Usonian
 UTEP
 Utes
@@ -3606,8 +3639,8 @@ Westmoreland
 Westview
 Westville
 Wever
-Wharves
 wharves
+Wharves
 Wheatlands
 Wheelocktown
 Whilldin
@@ -3735,6 +3768,7 @@ Zellwood
 Zenon
 Zenus
 Zerbini
+Zeytinli
 Zhipu
 Zibart
 Zimco
