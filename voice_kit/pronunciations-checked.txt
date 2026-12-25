@@ -204,6 +204,7 @@ Astrion
 Atagi
 Atawalia
 Atayde
+Atiqot
 Atmore
 Atoka
 Atomics
@@ -355,6 +356,7 @@ Beluthahatchee
 Belview
 Belvoir
 Bemberg
+Benati
 benched
 Bendelow
 Benevola
@@ -515,6 +517,7 @@ Bucktown
 Budington
 Buffat
 Bulgari
+Bulgatz
 Bullitt
 Bumby
 Bunia
@@ -714,6 +717,7 @@ Chinnabee
 Chinsegut
 Chipco
 Chipola
+Chipotle
 CHIPS
 Chipunta
 Chitwoods
@@ -971,8 +975,8 @@ Dearbon
 Deatsville
 DeBardeleben
 DeBary
-DeBerry
 Deberry
+DeBerry
 DeBow
 DeCaterina
 Decaturville
@@ -1064,6 +1068,7 @@ Doughty
 Douthrittville
 Dowell
 Dowelltown
+downgraded
 Doyles
 Doziers
 Dragonflies
@@ -1206,8 +1211,8 @@ Enitachopko
 Enon
 enslavers
 Enslens
-entrenchments
 Entrenchments
+entrenchments
 Entrepreneurs
 Eosary
 Epsibeth
@@ -1609,6 +1614,7 @@ Harchertown
 Hardscuffle
 Haricon
 Harlee
+Harlingen
 Harlinsdale
 Harllee
 Harlon
@@ -1625,8 +1631,8 @@ Hatchie
 Haulover
 Haversons
 Hawkin
-HAWKINSVILLE
 Hawkinsville
+HAWKINSVILLE
 Hawkshaw
 hawt
 HAYI
@@ -1836,6 +1842,7 @@ Jaron
 Jarret
 Jask
 JASSM
+Javion
 Jaxon
 Jaylan
 Jayvin
@@ -1979,6 +1986,7 @@ Kuni
 Kupfrian
 Kurum
 Kushla
+Kutryk
 Ky
 Kyivstoner
 Kykers
@@ -2264,6 +2272,7 @@ Memphians
 Menawa
 Mendoni
 Menin
+Menon
 menswear
 Menéndez
 Meppen
@@ -2333,6 +2342,7 @@ Mogadishu
 Mohapatra
 MOJO
 Molluscan
+Molniya
 Molyneux
 Momcilovic
 Monford
@@ -2430,6 +2440,7 @@ naturopath
 Navdeep
 Naxian
 NCIC
+Ndjili
 Nebo
 Neddy
 Needmore
@@ -2484,6 +2495,7 @@ Nortman
 Nosegay
 Notime
 NOW
+Nowinsky
 npj
 Nuestra
 Nugalla
@@ -2507,11 +2519,11 @@ Oaklawn
 Oakleigh
 Oakside
 Oakview
-obelisk
 Obelisk
+obelisk
 obelisks
-oceanarium
 Oceanarium
+oceanarium
 Ocheeseulga
 Ochisi
 Ochuse
@@ -2779,8 +2791,8 @@ Precooler
 Prehistory
 Pren
 presbytery
-pressmen
 Pressmen
+pressmen
 Prestwick
 preta
 Preussel
@@ -2798,8 +2810,8 @@ projectionist
 promenade
 Promenade
 prospected
-Protesters
 protesters
+Protesters
 Protohistoric
 protégé
 Prud
@@ -3003,8 +3015,8 @@ Salvatorian
 salvors
 Samburg
 SAN
-Sanatorium
 sanatorium
+Sanatorium
 Sanberg
 Sanctified
 Sandestin
@@ -3105,8 +3117,8 @@ Shipwrecks
 Shishinden
 Shiyan
 Sho
-Shoal
 shoal
+Shoal
 shoaling
 Shockly
 Shofners
@@ -3336,8 +3348,8 @@ Swatting
 Sweetgum
 Sweett
 Swingles
-Syllabary
 syllabary
+Syllabary
 Synodical
 Synogogue
 Tabard
@@ -3543,8 +3555,8 @@ Umeozulu
 Unassigned
 uncarved
 Unconquered
-uncrewed
 Uncrewed
+uncrewed
 Undurraga
 UNESCO
 unexamined
@@ -3825,6 +3837,7 @@ Zabien
 Zacharia
 Zadek
 Zahid
+Zaidi
 Zana
 Zardari
 Zayden
@@ -3844,6 +3857,7 @@ Zimco
 Zinszer
 Zipline
 Zippin
+Zohar
 Zoldan
 Zolfo
 Zollicoffer
