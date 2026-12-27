@@ -29,6 +29,7 @@ Adelia
 Aderholdt
 Adhanom
 Adhikari
+Adirondacks
 Adrien
 Aelfwig
 Aermotor
@@ -224,6 +225,8 @@ Aucilla
 Audley
 Audrianna
 Augustin
+Augustoritum
+Aurelius
 Aureomycin
 Aurignacian
 Aury
@@ -397,6 +400,7 @@ Blackthorn
 Blackwater
 Blanca
 Blant
+BLAST
 BLAZE
 Blevens
 Blocton
@@ -537,8 +541,8 @@ Burkville
 Burlesons
 Burndine
 Burneys
-Burra
 burra
+Burra
 Burrall
 Burrell
 Burslem
@@ -939,8 +943,8 @@ Cyberhawk
 Cybersecurity
 Cycad
 Cycadia
-Cyclone
 cyclone
+Cyclone
 Cygnets
 cypresses
 d'Eimar
@@ -998,6 +1002,7 @@ DeHaven
 deLavaud
 Delcy
 DeLeon
+Delgatty
 Dellet
 Dellora
 Dellrose
@@ -1026,6 +1031,7 @@ detachments
 detainee
 detainees
 DeVault
+Devender
 Devorada
 DeVotie
 DeYampert
@@ -1165,6 +1171,7 @@ Elderberry
 Electa
 Electious
 Eleni
+Elevance
 Eliam
 Eliscera
 Eliska
@@ -1202,8 +1209,8 @@ Emuckfau
 Emuckfaw
 Encanchata
 Encanto
-Endurance
 endurance
+Endurance
 engage
 engaged
 engagement
@@ -1426,6 +1433,7 @@ Gaineswood
 Galberry
 Galilaeo
 Galilei
+Gallabat
 Gallie
 Gambian
 Gammelbert
@@ -1583,8 +1591,8 @@ Gérard
 Haardt
 Haast
 HABS
-hacienda
 Hacienda
+hacienda
 Hackleburg
 hadjo
 Hadnott
@@ -1794,6 +1802,7 @@ Indiantown
 indoors
 ingredient
 Innerarity
+Inrap
 INRAP
 insecure
 Intelligencer
@@ -1973,12 +1982,13 @@ Knollwood
 Knoxvillians
 Koinonia
 Kolana
+Kord
 Kospi
 Kossie
 Kossola
 Kostiantynivka
-kraals
 Kraals
+kraals
 KrateoSky
 kratom
 Kreissle
@@ -2121,8 +2131,8 @@ louvered
 Louvin
 Loval
 Lovedale
-Loveliest
 loveliest
+Loveliest
 Loveman
 Loveville
 Loxley
@@ -2182,8 +2192,8 @@ Mandrella
 Manely
 Mangroves
 mankind
-manse
 Manse
+manse
 Mansford
 Manuel
 Manumission
@@ -2535,8 +2545,8 @@ Oakview
 obelisk
 Obelisk
 obelisks
-Oceanarium
 oceanarium
+Oceanarium
 Ocheeseulga
 Ochisi
 Ochuse
@@ -2820,11 +2830,11 @@ Proceeds
 programmable
 Prohibition
 projectionist
-Promenade
 promenade
+Promenade
 prospected
-protesters
 Protesters
+protesters
 Protohistoric
 protégé
 Prud
@@ -2866,6 +2876,7 @@ Quonset
 Rabbeth
 racehorses
 Racheff
+Racin
 Racoon
 Radiocarbon
 Rafaschieri
@@ -2881,6 +2892,7 @@ Ranae
 Rane
 RAPSTONE
 Rasa
+Rasean
 Ratcliffes
 Raum
 Raus
@@ -2922,8 +2934,8 @@ reputational
 rerun
 researcher
 researcher's
-researchers
 Researchers
+researchers
 resistivity
 resource
 Resources
@@ -3131,8 +3143,8 @@ Shipwrecks
 Shishinden
 Shiyan
 Sho
-Shoal
 shoal
+Shoal
 shoaling
 Shockly
 Shofners
@@ -3356,6 +3368,7 @@ Surfside
 Sustainment
 Suvendu
 SWAC
+Swagel
 Swancott
 Swarmbotics
 Swarmer
@@ -3364,8 +3377,8 @@ Swatting
 Sweetgum
 Sweett
 Swingles
-syllabary
 Syllabary
+syllabary
 Synodical
 Synogogue
 Tabard
