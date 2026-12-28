@@ -38,6 +38,7 @@ AeroVironment
 Aeterna
 AfD
 Affricanna
+AForce
 Africatown
 Afrika
 Afton
@@ -144,6 +145,7 @@ Anutin
 Anxiously
 Anzu
 Apalatchukla
+Aperia
 Apexx
 APKWS
 Apoka
@@ -284,8 +286,8 @@ Ballfield
 ballplayers
 Balochistan
 Bamma
-bandshell
 Bandshell
+bandshell
 Baradat
 Baranoff
 Baratz
@@ -317,6 +319,7 @@ bastions
 Bathhouse
 bathyscaphe
 Batich
+Batoon
 Baughs
 Baxian
 Bayflite
@@ -943,10 +946,11 @@ Cyberhawk
 Cybersecurity
 Cycad
 Cycadia
-cyclone
 Cyclone
+cyclone
 Cygnets
 cypresses
+Cádiz
 d'Eimar
 D'Oro
 Dadeville
@@ -983,8 +987,8 @@ Dearbon
 Deatsville
 DeBardeleben
 DeBary
-Deberry
 DeBerry
+Deberry
 DeBow
 DeCaterina
 Decaturville
@@ -1083,8 +1087,8 @@ Doyles
 Doziers
 Dragonflies
 Dragonfly
-Dragoon
 dragoon
+Dragoon
 Dragoons
 Drapatyi
 Dreka
@@ -1137,6 +1141,7 @@ Eastside
 Eastview
 Eatonville
 Eberson
+Ebonyi
 Echebucsassa
 Echodyne
 Echota
@@ -1154,6 +1159,7 @@ Edmondsons
 Edwardsville
 Edzell
 Efford
+Eget
 Eggbeater
 Eggmont
 Egmont
@@ -1209,8 +1215,8 @@ Emuckfau
 Emuckfaw
 Encanchata
 Encanto
-endurance
 Endurance
+endurance
 engage
 engaged
 engagement
@@ -1446,8 +1452,8 @@ Gardendale
 Gardenhires
 Garma
 Garrisons
-Gaseous
 gaseous
+Gaseous
 Gasparilla
 Gatehouse
 Gatepost
@@ -1571,6 +1577,7 @@ Guacara
 Guana
 Guangxi
 Guantanamo
+Guantánamo
 Guaranty
 Guardhouse
 Guerreri
@@ -1591,8 +1598,8 @@ Gérard
 Haardt
 Haast
 HABS
-Hacienda
 hacienda
+Hacienda
 Hackleburg
 hadjo
 Hadnott
@@ -1645,8 +1652,8 @@ Haulover
 Haversons
 Hawkeyes
 Hawkin
-Hawkinsville
 HAWKINSVILLE
+Hawkinsville
 Hawkshaw
 hawt
 HAYI
@@ -1987,8 +1994,8 @@ Kospi
 Kossie
 Kossola
 Kostiantynivka
-Kraals
 kraals
+Kraals
 KrateoSky
 kratom
 Kreissle
@@ -2021,8 +2028,8 @@ lah
 Lairdland
 Lakenheath
 Lambuth
-Lamolithic
 lamolithic
+Lamolithic
 Lanark
 Landbridge
 Landerdale
@@ -2107,6 +2114,7 @@ Lobman
 locate
 located
 Lockelier
+Locksley
 Logano
 Lohmans
 Lokke
@@ -2859,8 +2867,8 @@ Qassem
 Qayden
 Qiulae
 quadcopter
-quadrangle
 Quadrangle
+quadrangle
 quarried
 Quarryville
 quartered
@@ -2934,13 +2942,14 @@ reputational
 rerun
 researcher
 researcher's
-Researchers
 researchers
+Researchers
 resistivity
 resource
-Resources
 resources
+Resources
 resubscribe
+retaliates
 retrial
 retributive
 retried
@@ -3069,6 +3078,7 @@ Sawney
 Sawpit
 Sawyer
 Sayin
+scannable
 Scarboro
 Scarboroughs
 Scarritt
@@ -3413,8 +3423,8 @@ Tams
 Tanasi
 Tanbark
 Tanganyika
-Tannery
 tannery
+Tannery
 Tansi
 Tantie
 Tanyard
@@ -3475,6 +3485,7 @@ Thunderchief
 Thunderjet
 Thunderstreak
 Thylogale
+Tiakola
 Tiangong
 Tidence
 Tidman
@@ -3586,8 +3597,8 @@ Umeozulu
 Unassigned
 uncarved
 Unconquered
-uncrewed
 Uncrewed
+uncrewed
 Undurraga
 UNESCO
 unexamined
@@ -3619,6 +3630,7 @@ Uprety
 Upsala
 upstate
 upstream
+Uralic
 Uriah
 urns
 Uror
@@ -3765,6 +3777,7 @@ Whittens
 Whitter
 Whitthorne
 Whittler
+Whooper
 Wi
 WIAT
 Wiedrich
