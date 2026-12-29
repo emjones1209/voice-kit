@@ -145,6 +145,7 @@ Anutin
 Anxiously
 Anzu
 Apalatchukla
+Aparna
 Aperia
 Apexx
 APKWS
@@ -521,6 +522,7 @@ Bruninga
 Brusher
 Bryansk
 Bryants
+Bu
 Bucker
 buckminsterfullerene
 Bucktown
@@ -544,8 +546,8 @@ Burkville
 Burlesons
 Burndine
 Burneys
-burra
 Burra
+burra
 Burrall
 Burrell
 Burslem
@@ -664,6 +666,7 @@ Cebe
 Cedahoma
 Cedarville
 Cedarwood
+Cederian
 Ceia
 Celdon
 Celestial
@@ -946,8 +949,8 @@ Cyberhawk
 Cybersecurity
 Cycad
 Cycadia
-Cyclone
 cyclone
+Cyclone
 Cygnets
 cypresses
 Cádiz
@@ -987,8 +990,8 @@ Dearbon
 Deatsville
 DeBardeleben
 DeBary
-DeBerry
 Deberry
+DeBerry
 DeBow
 DeCaterina
 Decaturville
@@ -1087,8 +1090,8 @@ Doyles
 Doziers
 Dragonflies
 Dragonfly
-dragoon
 Dragoon
+dragoon
 Dragoons
 Drapatyi
 Dreka
@@ -1215,8 +1218,8 @@ Emuckfau
 Emuckfaw
 Encanchata
 Encanto
-Endurance
 endurance
+Endurance
 engage
 engaged
 engagement
@@ -1331,6 +1334,7 @@ fibered
 Fickles
 Ficus
 Fiddlin
+Fifita
 Fikestown
 finale
 Fincastle
@@ -1547,6 +1551,7 @@ Grantville
 Grassin
 Grassmere
 Gravehouse
+Gravelin
 Graymont
 Graysville
 Grayton
@@ -1598,8 +1603,8 @@ Gérard
 Haardt
 Haast
 HABS
-hacienda
 Hacienda
+hacienda
 Hackleburg
 hadjo
 Hadnott
@@ -1918,6 +1923,7 @@ Kaeden
 Kahana
 Kahwaji
 Kainerugaba
+Kaleb
 Kalmia
 Kamden
 Kanapaha
@@ -1945,8 +1951,8 @@ Kerch
 Kerk
 Ketchall
 Kettlefoot
-Keyboardist
 keyboardist
+Keyboardist
 Keyshawn
 Kh
 Khafji
@@ -2028,8 +2034,8 @@ lah
 Lairdland
 Lakenheath
 Lambuth
-lamolithic
 Lamolithic
+lamolithic
 Lanark
 Landbridge
 Landerdale
@@ -2309,6 +2315,7 @@ Meraphis
 Mercatus
 Mercerizing
 Meres
+meringue
 Merkury
 Merriment
 Merryweathers
@@ -2505,6 +2512,7 @@ Nithya
 Nittaw
 Niuyaka
 NOAA
+Noard
 Noblit
 Noboa
 Nocks
@@ -2550,11 +2558,11 @@ Oaklawn
 Oakleigh
 Oakside
 Oakview
-obelisk
 Obelisk
+obelisk
 obelisks
-oceanarium
 Oceanarium
+oceanarium
 Ocheeseulga
 Ochisi
 Ochuse
@@ -2746,6 +2754,7 @@ Peytonsville
 Pfann
 Pfening
 Pha
+Phalke
 Phelp
 phenols
 Philipstown
@@ -2838,11 +2847,12 @@ Proceeds
 programmable
 Prohibition
 projectionist
-promenade
 Promenade
+promenade
+ProPublica
 prospected
-Protesters
 protesters
+Protesters
 Protohistoric
 protégé
 Prud
@@ -2867,8 +2877,8 @@ Qassem
 Qayden
 Qiulae
 quadcopter
-Quadrangle
 quadrangle
+Quadrangle
 quarried
 Quarryville
 quartered
@@ -2942,12 +2952,12 @@ reputational
 rerun
 researcher
 researcher's
-researchers
 Researchers
+researchers
 resistivity
 resource
-resources
 Resources
+resources
 resubscribe
 retaliates
 retrial
@@ -3423,6 +3433,7 @@ Tams
 Tanasi
 Tanbark
 Tanganyika
+Tangut
 tannery
 Tannery
 Tansi
