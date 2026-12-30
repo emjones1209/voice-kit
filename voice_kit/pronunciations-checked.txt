@@ -2,6 +2,7 @@
 # voice_kit.check skips them. One word per line.
 Aaittafama
 Abbaye
+Abduall
 Abelardo
 Aberfoil
 Abiaka
@@ -287,8 +288,8 @@ Ballfield
 ballplayers
 Balochistan
 Bamma
-Bandshell
 bandshell
+Bandshell
 Baradat
 Baranoff
 Baratz
@@ -346,6 +347,7 @@ Beechville
 Beehead
 Beeland
 Begay
+Behel
 Beidlemans
 Beiglett
 Beijing
@@ -431,6 +433,7 @@ Bobwhite
 Boccato's
 Bodeham
 Bodor
+Bogd
 Boggy
 Boisey
 Bokeelia
@@ -546,8 +549,8 @@ Burkville
 Burlesons
 Burndine
 Burneys
-Burra
 burra
+Burra
 Burrall
 Burrell
 Burslem
@@ -743,6 +746,7 @@ Choctaw
 Chokonikla
 Chorley
 Chota
+Christkindlmarkt
 Christmasville
 Chucalissa
 Chuckey
@@ -1090,8 +1094,8 @@ Doyles
 Doziers
 Dragonflies
 Dragonfly
-Dragoon
 dragoon
+Dragoon
 Dragoons
 Drapatyi
 Dreka
@@ -1218,8 +1222,8 @@ Emuckfau
 Emuckfaw
 Encanchata
 Encanto
-endurance
 Endurance
+endurance
 engage
 engaged
 engagement
@@ -1231,8 +1235,9 @@ Enitachopko
 Enon
 enslavers
 Enslens
-entrenchments
+enthroned
 Entrenchments
+entrenchments
 Entrepreneurs
 Eosary
 Epsibeth
@@ -1444,6 +1449,7 @@ Galberry
 Galilaeo
 Galilei
 Gallabat
+Galliano
 Gallie
 Gambian
 Gammelbert
@@ -1603,8 +1609,8 @@ Gérard
 Haardt
 Haast
 HABS
-Hacienda
 hacienda
+Hacienda
 Hackleburg
 hadjo
 Hadnott
@@ -1657,8 +1663,8 @@ Haulover
 Haversons
 Hawkeyes
 Hawkin
-HAWKINSVILLE
 Hawkinsville
+HAWKINSVILLE
 Hawkshaw
 hawt
 HAYI
@@ -1792,6 +1798,7 @@ Iberville
 Ibirico
 Ibitachuco
 Icehouse
+identifiers
 Ignazio
 Igous
 Ikes
@@ -1814,8 +1821,8 @@ Indiantown
 indoors
 ingredient
 Innerarity
-Inrap
 INRAP
+Inrap
 insecure
 Intelligencer
 Intendants
@@ -2000,8 +2007,8 @@ Kospi
 Kossie
 Kossola
 Kostiantynivka
-kraals
 Kraals
+kraals
 KrateoSky
 kratom
 Kreissle
@@ -2145,8 +2152,8 @@ louvered
 Louvin
 Loval
 Lovedale
-loveliest
 Loveliest
+loveliest
 Loveman
 Loveville
 Loxley
@@ -2383,6 +2390,7 @@ Molniya
 Molyneux
 Momcilovic
 Monford
+Mongolians
 Moniac
 Monkeynaut
 Montbrook
@@ -2683,8 +2691,8 @@ Papy
 papyrus
 Paran
 Paranthropus
-pararescueman
 Pararescueman
+pararescueman
 pararescuemen
 Paratransit
 Parham
@@ -2807,6 +2815,7 @@ Pollinator
 Polyclinic
 Polymarket
 Pompei
+Pomy
 Poro
 Portavant
 Portersville
@@ -2847,8 +2856,8 @@ Proceeds
 programmable
 Prohibition
 projectionist
-Promenade
 promenade
+Promenade
 ProPublica
 prospected
 protesters
@@ -2877,8 +2886,8 @@ Qassem
 Qayden
 Qiulae
 quadcopter
-quadrangle
 Quadrangle
+quadrangle
 quarried
 Quarryville
 quartered
@@ -2918,8 +2927,8 @@ Rawlingsville
 Readyville
 rebounds
 reburied
-recompression
 Recompression
+recompression
 Recordhunter
 recrossed
 Reddicks
@@ -3060,8 +3069,8 @@ Salvatorian
 salvors
 Samburg
 SAN
-Sanatorium
 sanatorium
+Sanatorium
 Sanberg
 Sanctified
 Sandestin
@@ -3169,6 +3178,7 @@ shoaling
 Shockly
 Shofners
 Sholom
+SHORAD
 Shoreland
 Shorterville
 Shottsville
@@ -3264,6 +3274,7 @@ Sota
 Soufia
 Soulwalk
 SOUTH
+Southampton
 Southbank
 Soxhnamaimounatou
 Sozcu
@@ -3397,8 +3408,8 @@ Swatting
 Sweetgum
 Sweett
 Swingles
-Syllabary
 syllabary
+Syllabary
 Synodical
 Synogogue
 Tabard
@@ -3568,6 +3579,7 @@ truces
 Truckin
 Trueman
 Trussville
+truTV
 Trysting
 Tubas
 Tuckahoe
@@ -3608,8 +3620,8 @@ Umeozulu
 Unassigned
 uncarved
 Unconquered
-Uncrewed
 uncrewed
+Uncrewed
 Undurraga
 UNESCO
 unexamined
@@ -3850,6 +3862,7 @@ Woolworths
 Wootens
 Workboat
 WORKPLAY
+Wosje
 Wreckers
 Wulnoth
 WXYZ
@@ -3925,6 +3938,7 @@ Zurhorst
 Zveare
 Zverev
 Zwerg
+Zyan
 Ábrego
 índio
 Île
