@@ -341,6 +341,7 @@ Beany
 Beasor
 Beauford
 beautification
+Becerra
 Beckleys
 Beeches
 Beechgrove
@@ -552,8 +553,8 @@ Burkville
 Burlesons
 Burndine
 Burneys
-Burra
 burra
+Burra
 Burrall
 Burrell
 Burslem
@@ -957,8 +958,8 @@ Cyberhawk
 Cybersecurity
 Cycad
 Cycadia
-Cyclone
 cyclone
+Cyclone
 Cygnets
 cypresses
 Cádiz
@@ -1062,6 +1063,7 @@ Dinnette
 Dio
 Diq
 Diribe
+discounted
 Disengagement
 Dismals
 Dixona
@@ -1086,6 +1088,7 @@ Dool
 Doone
 doorknobs
 Dorrit
+Doryan
 Dosimetry
 Doublehead
 Doubleheads
@@ -1098,8 +1101,8 @@ Doyles
 Doziers
 Dragonflies
 Dragonfly
-dragoon
 Dragoon
+dragoon
 Dragoons
 Drapatyi
 Dreka
@@ -1226,8 +1229,8 @@ Emuckfau
 Emuckfaw
 Encanchata
 Encanto
-endurance
 Endurance
+endurance
 engage
 engaged
 engagement
@@ -1803,6 +1806,7 @@ Iberville
 Ibirico
 Ibitachuco
 Icehouse
+ICEYE
 identifiers
 Ignazio
 Igous
@@ -1963,8 +1967,8 @@ Kerch
 Kerk
 Ketchall
 Kettlefoot
-Keyboardist
 keyboardist
+Keyboardist
 Keyshawn
 Kh
 Khafji
@@ -2046,8 +2050,8 @@ lah
 Lairdland
 Lakenheath
 Lambuth
-Lamolithic
 lamolithic
+Lamolithic
 Lanark
 Landbridge
 Landerdale
@@ -2521,6 +2525,7 @@ Nicotoon
 Nicu
 Nieuwe
 Nimroz
+Nimz
 Ninemile
 Nipah
 Nisbit
@@ -2578,8 +2583,8 @@ Oakview
 obelisk
 Obelisk
 obelisks
-Oceanarium
 oceanarium
+Oceanarium
 Ocheeseulga
 Ochisi
 Ochuse
@@ -2700,8 +2705,8 @@ Papy
 papyrus
 Paran
 Paranthropus
-pararescueman
 Pararescueman
+pararescueman
 pararescuemen
 Paratransit
 Parham
@@ -2849,8 +2854,8 @@ Precooler
 Prehistory
 Pren
 presbytery
-Pressmen
 pressmen
+Pressmen
 Prestwick
 preta
 Preussel
@@ -2865,8 +2870,8 @@ Proceeds
 programmable
 Prohibition
 projectionist
-promenade
 Promenade
+promenade
 ProPublica
 prospected
 Protesters
@@ -2936,8 +2941,8 @@ Rawlingsville
 Readyville
 rebounds
 reburied
-Recompression
 recompression
+Recompression
 Recordhunter
 recrossed
 Reddicks
@@ -2955,6 +2960,7 @@ regattas
 Reinhardts
 Reko
 Reliables
+ReliaQuest
 relocating
 remake
 rematch
@@ -2970,8 +2976,8 @@ reputational
 rerun
 researcher
 researcher's
-researchers
 Researchers
+researchers
 resistivity
 resource
 Resources
@@ -3419,8 +3425,8 @@ Swatting
 Sweetgum
 Sweett
 Swingles
-syllabary
 Syllabary
+syllabary
 Synodical
 Synogogue
 Tabard
@@ -3631,8 +3637,8 @@ Umeozulu
 Unassigned
 uncarved
 Unconquered
-uncrewed
 Uncrewed
+uncrewed
 Undurraga
 UNESCO
 unexamined
@@ -3794,8 +3800,8 @@ Westmoreland
 Westview
 Westville
 Wever
-wharves
 Wharves
+wharves
 Wheatlands
 Wheelocktown
 Whilldin
