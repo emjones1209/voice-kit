@@ -66,6 +66,10 @@ class Text(unittest.TestCase):
             ("its third increase this year", "increase", "noun"), ("a ban on imports", "imports", "noun"),
             ("to import diesel", "import", None), ("a longtime advocate for patients", "advocate", "noun"),
             ("million people live along the coast", "live", "dwell"), ("with live music", "live", None),
+            ("The corvette capsized with only its bow visible", "bow", "ship"),
+            ("She took a bow", "bow", "ship"), ("a boat, a bow and arrows", "bow", None),
+            ("a red bow on the gift", "bow", None), ("the courts present some countries as safe", "present", "verb"),
+            ("residents present at the meeting", "present", None), ("its present site", "present", "noun"),
             ("no detectable lead", "lead", "metal"), ("no clear lead", "lead", None)]:
             self.assertEqual({w: k for _, _, w, k in choices(text)}.get(word), kind, text)
 

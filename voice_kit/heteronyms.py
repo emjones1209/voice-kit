@@ -54,6 +54,8 @@ SUSPECTERS = {"officials", "agencies", "researchers", "police", "investigators",
 # Things that "close" at the end of a day or for good: "polls close at 8".
 CLOSERS = {"polls", "schools", "stores", "shops", "offices", "banks", "markets", "roads", "lanes", "doors", "sites",
            "restaurants", "voting", "applications", "nominations", "registration"}
+# A word after "present" that it's the verb for: "courts present some countries as safe".
+PRESENTED = VERB_AFTER | {"some", "several", "many", "new", "evidence", "findings", "awards", "serious", "two", "three"}
 
 # Also adjectives ("a close race", "largely separate"): only clear verb clues count for these.
 ALSO_ADJECTIVES = {"close", "separate", "moderate", "upset", "present"}
@@ -128,6 +130,26 @@ NOT_SPORTS_AFTER = {"attorney", "attorneys", "lawyer", "lawyers", "counsel", "te
                     "ministry", "minister", "secretary", "department", "official", "officials", "policy",
                     "bill", "systems", "system", "technology", "of"}
 
+# "Bow" rhymes with "cow" for a ship's front and for bending ("took a bow", "bow out"), and with "go"
+# for an archer's, a violin's or a ribbon's, which is espeak's reading. The passage decides for a ship.
+SENSES.update({w: {"sense": "ship", "phonemes": ipa} for w, ipa in {"bow": "bˈaʊ", "bows": "bˈaʊz"}.items()})
+SHIP_WORDS = re.compile(r"\b(?:ships?|warships?|vessels?|boats?|corvettes?|frigates?|destroyers?|submarines?|tankers?"
+                        r"|freighters?|ferry|ferries|yachts?|barges?|hull|stern|capsized|sank|aboard)\b", re.I)
+NOT_SHIP_BOW = re.compile(r"\b(?:arrows?|arrowheads?|archers?|archery|bow ?strings?|violins?|cellos?|fiddles?|ribbons?"
+                          r"|bow (?:ties?|hunt\w*|season))\b", re.I)
+
+
+def bow_sense(tokens, i, text):
+    """"ship" when "bow" at tokens[i] rhymes with "cow", or None."""
+    if not tokens[i][2].islower() or NOT_SHIP_BOW.search(text):
+        return None
+    before = tokens[i - 1][2].lower() if i else ""
+    after = tokens[i + 1][2].lower() if i + 1 < len(tokens) else ""
+    bending = after in ("out", "to", "down") and before in VERB_BEFORE \
+        or before == "a" and i > 1 and tokens[i - 2][2].lower() in ("take", "takes", "took", "taking")
+    return "ship" if bending or SHIP_WORDS.search(text) else None
+
+
 # Words espeak only knows as verbs ("rih-COUNT" even in "a recount"), with the noun's phonemes.
 # In the news the noun is far more common ("a recount", "10 rebounds"), so it is chosen unless
 # a clue points to the verb ("will recount the ballots").
@@ -189,8 +211,8 @@ def choices(text):
     tokens = [(m.start(), m.end(), m.group().replace("’", "'")) for m in TOKEN.finditer(text)]
     for i, (start, end, word) in enumerate(tokens):
         if word.lower() in SENSES:
-            sports = SENSES[word.lower()]["sense"] == "sports"
-            found = sports_sense(tokens, i, text) if sports else sense(tokens, i)
+            by_passage = {"sports": sports_sense, "ship": bow_sense}.get(SENSES[word.lower()]["sense"])
+            found = by_passage(tokens, i, text) if by_passage else sense(tokens, i)
             if found:
                 yield start, end, word, found
             continue
@@ -212,6 +234,11 @@ def choices(text):
             yield start, end, word, "verb"
             continue
         if word == "suspect" and before in SUSPECTERS:
+            yield start, end, word, "verb"
+            continue
+        # "Courts present some countries as safe", but not "residents present at the meeting".
+        if word == "present" and before.endswith("s") and before not in NOUN_BEFORE and "'" not in before \
+                and after in PRESENTED:
             yield start, end, word, "verb"
             continue
         # "Access to records", "led to contracts": "to" before a plural is never the start of a verb.
