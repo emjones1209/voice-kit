@@ -17,7 +17,8 @@ NOT_A_NOUN = "|".join("""in of to for and or a an the from over worth with on by
     after before until when while which who whom so but if is was were are be been will would could
     should can may has have had said says online earlier already this yet too back up down off
     against between among across during under within without including using compared stolen taken
-    spent paid lost owed won given locally annually nationally overall""".split())
+    spent paid lost owed won given he she it they we you above below short payable near
+    starting ago later recently locally annually nationally overall""".split())
 TITLES = {"Dr": "Doctor", "Gov": "Governor", "Sen": "Senator", "Rep": "Representative", "Lt": "Lieutenant",
           "Sgt": "Sergeant", "Capt": "Captain", "Col": "Colonel", "Adm": "Admiral", "Mt": "Mount", "Ft": "Fort",
           "Mrs": "Missus", "Mr": "Mister", "Ms": "Miz", "St": "Saint",
@@ -160,6 +161,11 @@ def speakable(text):
                lambda m: f", {m[1]} and {m[2]}"
                + (f", {m[3]} and {m[4]} in {'the ' + m[5] if m[5] else 'conference'}" if m[3] else "") + ",", t)
     t = re.sub(r"\$(\d[\d,]*)\.(\d\d)\b", lambda m: f"{m[1]} dollars and {int(m[2])} cents", t)  # $4.90
+    # "$144,000 bid" -> "144000 dollar bid", by the same test as the millions above, and
+    # only after "a", "its", "five" and the like ("about $30,000 short" is an amount).
+    t = re.sub(rf"(?i:(?<=\ba )|(?<=\ban )|(?<=\bthe )|(?<=\bits )|(?<=\bhis )|(?<=\bher )|(?<=\btheir )|(?<='s )"
+               rf"|(?<=\bminimum )|(?<=\bmaximum )|(?<=\bone-time )|(?<=\btwo )|(?<=\bthree )|(?<=\bfour )|(?<=\bfive ))"
+               rf"\$(\d[\d,]*)(?![\d.])(?=\s+(?!(?:{NOT_A_NOUN})\b|[a-z]{{2,}}[a-df-z]ed\b)[a-z])", r"\1 dollar", t)
     t = re.sub(r"\$(\d[\d,]*)", r"\1 dollars", t)                                   # $17
     t = re.sub(r"(\d)\.(\d)", r"\1 point \2", t)                                   # 3.5 million (cents handled above)
     t = re.sub(r"(\d)\s?%", r"\1 percent", t)

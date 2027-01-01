@@ -51,6 +51,10 @@ class Text(unittest.TestCase):
         self.assertEqual(speakable("a $6.7 million seed round"), "A 6 point 7 million dollar seed round")
         self.assertEqual(speakable("about $396 million more"), "About 396 million dollars more")
         self.assertEqual(speakable("$6.3 billion stolen in"), "6 point 3 billion dollars stolen in")
+        self.assertEqual(speakable("approved a $144,000 bid"), "Approved a 144000 dollar bid")
+        self.assertEqual(speakable("about $30,000 short"), "About 30000 dollars short")
+        self.assertEqual(speakable("the $5,000 he owes"), "The 5000 dollars he owes")
+        self.assertEqual(speakable("a $4.90 ticket"), "A 4 dollars and 90 cents ticket")
         self.assertEqual(speakable("$8 million each"), "8 million dollars each")
         self.assertEqual(speakable("$443 million through 2028"), "443 million dollars through twenty twenty-eight")
 
