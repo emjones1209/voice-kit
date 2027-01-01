@@ -54,6 +54,17 @@ class Text(unittest.TestCase):
         self.assertEqual(speakable("$8 million each"), "8 million dollars each")
         self.assertEqual(speakable("$443 million through 2028"), "443 million dollars through twenty twenty-eight")
 
+    def test_sports_defense(self):
+        sports = lambda t: [w for _, _, w, kind in choices(t) if kind == "sports"]
+        self.assertEqual(sports("The Tide rushed for two touchdowns, and the defense allowed 87."), ["defense"])
+        self.assertEqual(sports("LSU ranks sixth in run defense."), ["defense"])
+        self.assertEqual(sports("Players on the offense were not satisfied."), ["offense"])
+        self.assertEqual(sports("He questioned the coach and the offense’s play."), ["offense's"])
+        for other in ("The Defense Department raised defense spending.", "The coach's defense attorney spoke.",
+                      "The coach was charged with sexual offenses.", "The judge called the offense serious.",
+                      "Ukraine's air defenses shot down 40 drones."):
+            self.assertEqual(sports(other), [], other)
+
     def test_abbreviations(self):
         self.assertEqual(speakable("Built ca. 1807 by Wm. Garrison."), "Built circa eighteen oh seven by William Garrison.")
         self.assertEqual(speakable("Brig. Gen. Lee and Maj. Gen. Hood"), "Brigadier General Lee and Major General Hood")

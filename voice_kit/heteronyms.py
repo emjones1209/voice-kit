@@ -85,6 +85,30 @@ SENSES = {
 }
 SKIP_BEFORE = {"some", "no", "any"}
 
+# "Defense" and "offense" are DEE-fense and AW-fense on a field, dih-FENSE and uh-FENSE everywhere
+# else (the military, the courts, crimes). The neighbouring words rarely settle it ("the defense
+# allowed 87"), so the whole passage does: the sports sense is chosen when it talks about a game.
+SENSES.update({w: {"sense": "sports", "phonemes": ipa} for w, ipa in {
+    "defense": "dˈiːfɛns", "defenses": "dˈiːfɛnsᵻz",
+    "offense": "ˈɔːfɛns", "offenses": "ˈɔːfɛnsᵻz",
+    "defense's": "dˈiːfɛnsᵻz", "offense's": "ˈɔːfɛnsᵻz"}.items()})
+SPORTS_WORDS = re.compile(r"""\b(?:football|basketball|soccer|volleyball|hockey|quarterbacks?|quarterbacked
+    |touchdowns?|linebackers?|cornerbacks?|receivers?|lineman|linemen|halftime|heisman|ncaa|fbs|fcs|nfl|nba
+    |playoffs?|coach|coached|coaches|crimson\ tide|tide's|rebounds|three-pointers?|fumbled?|punts?
+    |(?:offensive|defensive)\ coordinators?|field\ goals?|end\ zone|run\ game|running\ game|transfer\ portal
+    |beat\b.{0,60}\b\d+\ to\ \d+)\b""", re.I | re.X)
+# Enough for "offense" alone, which off the field is nearly always a crime and worded as one.
+OFFENSE_WORDS = re.compile(r"\b(?:team|teams|season|players|game|games|yards)\b", re.I)
+# Right before or after, these settle it by themselves.
+SPORTS_BEFORE = {"run", "pass", "passing", "rushing", "scoring", "zone", "perimeter"}
+NOT_SPORTS_BEFORE = {"air", "missile", "national", "civil", "legal", "criminal", "drone", "self", "title",
+                     "insanity", "sexual", "capital", "federal", "felony", "misdemeanor", "first-time",
+                     "serious", "violent", "sex", "drug", "traffic", "impeachable", "chargeable"}
+NOT_SPORTS_AFTER = {"attorney", "attorneys", "lawyer", "lawyers", "counsel", "team", "industry", "contractor",
+                    "contractors", "contract", "contracts", "company", "companies", "budget", "spending",
+                    "ministry", "minister", "secretary", "department", "official", "officials", "policy",
+                    "bill", "systems", "system", "technology", "of"}
+
 # Words espeak only knows as verbs ("rih-COUNT" even in "a recount"), with the noun's phonemes.
 # In the news the noun is far more common ("a recount", "10 rebounds"), so it is chosen unless
 # a clue points to the verb ("will recount the ballots").
@@ -94,6 +118,24 @@ NOUN_PHONEMES = {
 }
 
 TOKEN = re.compile(r"[A-Za-z][A-Za-z'’]*|[0-9][0-9,.]*|[^\sA-Za-z0-9]")
+
+
+def sports_sense(tokens, i, text):
+    """"sports" when "defense" or "offense" at tokens[i] is a team's, or None."""
+    word = tokens[i][2]
+    if not word.islower():   # "the Defense Department", "Breaking Defense"
+        return None
+    before = tokens[i - 1][2].lower() if i else ""
+    if before == "-" and i > 1:   # "self-defense", "zone-defense"
+        before = tokens[i - 2][2].lower()
+    after = tokens[i + 1][2].lower() if i + 1 < len(tokens) else ""
+    if before in NOT_SPORTS_BEFORE or after in NOT_SPORTS_AFTER:
+        return None
+    text = text.replace("’", "'")
+    if before in SPORTS_BEFORE or SPORTS_WORDS.search(text) \
+            or word == "offense" and OFFENSE_WORDS.search(text):
+        return "sports"
+    return None
 
 
 def sense(tokens, i):
@@ -125,7 +167,8 @@ def choices(text):
     tokens = [(m.start(), m.end(), m.group().replace("’", "'")) for m in TOKEN.finditer(text)]
     for i, (start, end, word) in enumerate(tokens):
         if word.lower() in SENSES:
-            found = sense(tokens, i)
+            sports = SENSES[word.lower()]["sense"] == "sports"
+            found = sports_sense(tokens, i, text) if sports else sense(tokens, i)
             if found:
                 yield start, end, word, found
             continue
