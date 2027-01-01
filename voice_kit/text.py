@@ -44,7 +44,7 @@ REGNAL_TITLES = r"Pope|King|Queen|Emperor|Empress|Prince|Princess|Tsar|Czar|Sult
 # Words after which a Roman numeral is a plain number ("World War II" -> "World War 2"), not a name.
 NUMBERED_THINGS = {"War", "Phase", "Title", "Increment", "Block", "Artemis", "Apollo", "Gemini", "Bowl", "Article",
                    "Chapter", "Part", "Volume", "Act", "Class", "Category", "Level", "Stage", "Tier", "Mark", "Type",
-                   "Section", "Round", "Council", "Grade", "Schedule", "Vatican", "Gen", "Series", "Model"}
+                   "Section", "Round", "Council", "Grade", "Division", "Bomb", "Schedule", "Vatican", "Gen", "Series", "Model"}
 
 
 def ordinal(n):
@@ -150,6 +150,14 @@ def speakable(text):
     text = speak_years(text)
     # The voice treats a comma inside a number as a pause ("20,000" -> "twenty, zero zero zero").
     t = re.sub(r"(?<=\d),(?=\d{3}(?!\d))", "", text)
+    # "£90 million" -> "90 million pounds" and "a €34 million deal" -> "a 34 million euro deal".
+    for sign, unit in (("£", "pound"), ("€", "euro")):
+        t = re.sub(rf"{sign}(\d+(?:\.\d+)?(?:\s+{SCALE})?)(?=(\s+(?!(?:{NOT_A_NOUN})\b|[a-z]{{2,}}[a-df-z]ed\b)[a-z])?)",
+                   lambda m: f"{m[1]} {unit}" + ("" if m[3] and m[2] else "s"), t)
+    # "1.5C (2.7F)" -> "1.5 degrees Celsius (2.7 degrees Fahrenheit)": only after a small word or a
+    # bracket and before more of the sentence, so "Class 5C" and a marker's number ("1C 14") stay.
+    t = re.sub(r"((?:\b(?:of|to|than|about|nearly|over|above|below|by|around|between|and|at|from|reach|roughly|under) |\()-?\d+(?:\.\d+)?)"
+               r" ?([CF])\b(?=\s+[a-z(]|[).,;]|$)", lambda m: f"{m[1]} degrees {'Celsius' if m[2] == 'C' else 'Fahrenheit'}", t)
     # "$10 billion lawsuit" -> "10 billion dollar lawsuit", but "$20 billion in goods" -> "dollars".
     # Only a noun after the amount takes "dollar": not a small word ("$396 million more", "$8 million
     # each", "$189 million when"), a past participle ("$6.3 billion stolen", "$1 billion linked to";
@@ -165,8 +173,8 @@ def speakable(text):
     # only after "a", "its", "five" and the like ("about $30,000 short" is an amount).
     t = re.sub(rf"(?i:(?<=\ba )|(?<=\ban )|(?<=\bthe )|(?<=\bits )|(?<=\bhis )|(?<=\bher )|(?<=\btheir )|(?<='s )"
                rf"|(?<=\bminimum )|(?<=\bmaximum )|(?<=\bone-time )|(?<=\btwo )|(?<=\bthree )|(?<=\bfour )|(?<=\bfive ))"
-               rf"\$(\d[\d,]*)(?![\d.])(?=\s+(?!(?:{NOT_A_NOUN})\b|[a-z]{{2,}}[a-df-z]ed\b)[a-z])", r"\1 dollar", t)
-    t = re.sub(r"\$(\d[\d,]*)", r"\1 dollars", t)                                   # $17
+               rf"\$(\d+)(?![\d.])(?=\s+(?!(?:{NOT_A_NOUN})\b|[a-z]{{2,}}[a-df-z]ed\b)[a-z])", r"\1 dollar", t)
+    t = re.sub(r"\$(\d+)", r"\1 dollars", t)                                   # $17
     t = re.sub(r"(\d)\.(\d)", r"\1 point \2", t)                                   # 3.5 million (cents handled above)
     t = re.sub(r"(\d)\s?%", r"\1 percent", t)
     t = re.sub(r"\bNo\. (\d)", r"number \1", t)
@@ -197,9 +205,18 @@ def speakable(text):
     t = re.sub(r",? Jr(?:\.|\b(?![-'’]))", " Junior", t)           # with or without its full stop
     t = re.sub(r",? Sr(?:\.|\b(?![-'’]))", " Senior", t)
     for abbr, word in TITLES.items():
+        t = re.sub(rf"\b{abbr}\.-(?=[a-z])", word + "-", t)        # "Gov.-elect Tommy Tuberville"
         t = re.sub(rf"\b{abbr}\. (?=[A-Z])", word + " ", t)
     for pattern, words in UNITS:
         t = re.sub(pattern, words, t)
+    # "SEC/ACC" and "F/A-18": the voice says "slash". "M/V" is a ship.
+    t = re.sub(r"\bM/V\b", "motor vessel", t)
+    t = re.sub(r"(?<=[a-z])/(?=[A-Z])", ", ", t)   # "Tennessee River/Cumberland River"
+    t = re.sub(r"(?<=[A-Za-z])/(?=[A-Za-z])", " ", t)
+    # "Shahed-136" -> "Shahed 136": the voice reads some of these hyphens as "minus". A run of capitals
+    # ending in Xs ("F/A-XX") is letters, not a Roman numeral.
+    t = re.sub(r"(?<=[A-Za-z])(?<!\bA)-(?=\d)", " ", t)   # "A 1" would be the article
+    t = re.sub(r"-XX\b", "-X X", t)
     t = roman_numerals(t)
     for abbr, month in MONTHS.items():
         t = t.replace(abbr + " ", month + " ")
@@ -207,6 +224,9 @@ def speakable(text):
     t = re.sub(rf"\b({'|'.join(MONTH_NAMES)}) (\d{{1,2}})\b(?!\d|st|nd|rd|th)", lambda m: f"{m[1]} {ordinal(int(m[2]))}", t)
     # "November 6th to 17" (from "Nov. 6-17") -> "November 6th to the 17th".
     t = re.sub(r"(\d(?:st|nd|rd|th)) to (\d{1,2})\b(?!\d|st|nd|rd|th| percent)", lambda m: f"{m[1]} to the {ordinal(int(m[2]))}", t)
+    # "December 15th and 16:" (from "Dec. 15 and 16") -> "December 15th and the 16th:".
+    t = re.sub(rf"\b((?:{'|'.join(MONTH_NAMES)}) \d{{1,2}}(?:st|nd|rd|th)) and (\d{{1,2}})(?=[:.,;]|$)",
+               lambda m: f"{m[1]} and the {ordinal(int(m[2]))}", t)
     t = re.sub(r",([\"”’]?)\s*([.;:!?])", r"\1\2", t)  # a quote ending in a comma can leave 'afraid,".'
     t = t.replace("&", " and ")
     t = re.sub(r"\s+", " ", t).strip().replace(" ,", ",").replace(",,", ",")

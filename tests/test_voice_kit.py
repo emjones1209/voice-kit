@@ -58,6 +58,17 @@ class Text(unittest.TestCase):
         self.assertEqual(speakable("$8 million each"), "8 million dollars each")
         self.assertEqual(speakable("$443 million through 2028"), "443 million dollars through twenty twenty-eight")
 
+    def test_context_words(self):
+        for text, word, kind in [
+            ("Polls close at 8", "close", "verb"), ("at the close of trading", "close", "verb"),
+            ("it landed close to homes", "close", None), ("the close race", "close", "noun"),
+            ("US officials suspect she fled", "suspect", "verb"), ("gave access to records", "records", "noun"),
+            ("its third increase this year", "increase", "noun"), ("a ban on imports", "imports", "noun"),
+            ("to import diesel", "import", None), ("a longtime advocate for patients", "advocate", "noun"),
+            ("million people live along the coast", "live", "dwell"), ("with live music", "live", None),
+            ("no detectable lead", "lead", "metal"), ("no clear lead", "lead", None)]:
+            self.assertEqual({w: k for _, _, w, k in choices(text)}.get(word), kind, text)
+
     def test_sports_defense(self):
         sports = lambda t: [w for _, _, w, kind in choices(t) if kind == "sports"]
         self.assertEqual(sports("The Tide rushed for two touchdowns, and the defense allowed 87."), ["defense"])
@@ -68,6 +79,24 @@ class Text(unittest.TestCase):
                       "The coach was charged with sexual offenses.", "The judge called the offense serious.",
                       "Ukraine's air defenses shot down 40 drones."):
             self.assertEqual(sports(other), [], other)
+
+    def test_symbols(self):
+        for text, said in {
+            "Fined $500,000, payable now": "Fined 500000 dollars, payable now",
+            "About £90 million was spent": "About 90 million pounds was spent",
+            "A £2 million trial, priced at £8.": "A 2 million pound trial, priced at 8 pounds.",
+            "Fined Meta €805 million": "Fined Meta 805 million euros",
+            "A limit of 1.5C (2.7F)": "A limit of 1 point 5 degrees Celsius (2 point 7 degrees Fahrenheit)",
+            "Class 5C and marker 1C 14": "Class 5C and marker 1C 14",
+            "A Shahed-136 and an A-1": "A Shahed 136 and an A-1",
+            "The SEC/ACC Challenge": "The SEC ACC Challenge",
+            "Tennessee River/Cumberland River": "Tennessee River, Cumberland River",
+            "Gov.-elect Tommy Tuberville": "Governor-elect Tommy Tuberville",
+            "At Division II, then Division I": "At Division 2, then Division 1",
+            "December 15 and 16: the vote": "December 15th and the 16th: the vote",
+            "November 3 and 12 others": "November 3rd and 12 others",
+        }.items():
+            self.assertEqual(speakable(text), said)
 
     def test_abbreviations(self):
         self.assertEqual(speakable("Built ca. 1807 by Wm. Garrison."), "Built circa eighteen oh seven by William Garrison.")

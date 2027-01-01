@@ -30,6 +30,7 @@ NOUN_BEFORE = {
     "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "dozen",
     "of", "in", "on", "for", "with", "without", "against", "by", "from", "into", "about",
     "under", "after", "before", "during", "over", "new", "former", "key", "lead", "main",
+    "first", "second", "third", "fourth", "fifth",
 }
 # A word right before that marks a verb: "they suspect", "will increase", "didn't object".
 VERB_BEFORE = {
@@ -47,6 +48,13 @@ VERB_AFTER = {
     "these", "those", "whether", "my", "our", "your",
 }
 
+# People who can "suspect" something: "officials suspect Russian sabotage".
+SUSPECTERS = {"officials", "agencies", "researchers", "police", "investigators", "authorities", "scientists",
+              "experts", "archaeologists", "detectives", "prosecutors", "doctors", "deputies"}
+# Things that "close" at the end of a day or for good: "polls close at 8".
+CLOSERS = {"polls", "schools", "stores", "shops", "offices", "banks", "markets", "roads", "lanes", "doors", "sites",
+           "restaurants", "voting", "applications", "nominations", "registration"}
+
 # Also adjectives ("a close race", "largely separate"): only clear verb clues count for these.
 ALSO_ADJECTIVES = {"close", "separate", "moderate", "upset", "present"}
 STRICT_VERB_BEFORE = {"to", "will", "would", "can", "could", "may", "might", "must", "should",
@@ -59,6 +67,17 @@ NOUN_AFTER = {"arrest", "-"}
 # usual sense, which is chosen only when a neighbouring word clearly points to it; espeak's own
 # reading ("leed") stands otherwise.
 SENSES = {
+    # "Live" as in "people live here", where espeak says the "live music" one.
+    "live": {
+        "sense": "dwell",
+        "phonemes": "lˈɪv",
+        "after": {"along", "alone", "longer", "more", "independently"},
+        "is": set(),
+        "before": {"people", "residents", "women", "men", "families", "children", "americans", "africans",
+                   "alabamians", "palestinians", "ukrainians", "israelis", "christians", "muslims", "users",
+                   "seniors", "veterans", "refugees", "billionaires", "humans"},
+        "of": set(),
+    },
     "lead": {
         "sense": "metal",
         "phonemes": "lˈɛd",
@@ -76,7 +95,7 @@ SENSES = {
         "is": {"toxic", "poisonous", "harmful", "dangerous", "hazardous", "a"},
         # A word right before ("containing some lead", "toxic lead"), skipping "some", "no", "any".
         "before": {"containing", "contains", "contain", "contained", "toxic", "elevated", "unsafe",
-                   "airborne", "detect", "detected", "melted", "molten"},
+                   "airborne", "detect", "detected", "detectable", "melted", "molten"},
         # "levels of lead", "traces of lead", "five tons of lead".
         "of": {"levels", "level", "traces", "trace", "amounts", "amount", "concentrations",
                "concentration", "pounds", "tons", "tonnes", "ounces", "kilograms", "grams",
@@ -115,6 +134,9 @@ NOT_SPORTS_AFTER = {"attorney", "attorneys", "lawyer", "lawyers", "counsel", "te
 NOUN_PHONEMES = {
     "recount": "ɹˈiːkaʊnt", "recounts": "ɹˈiːkaʊnts",
     "rebound": "ɹˈiːbaʊnd", "rebounds": "ɹˈiːbaʊndz",
+    "import": "ˈɪmpɔːɹt", "imports": "ˈɪmpɔːɹts", "refund": "ɹˈiːfʌnd", "refunds": "ɹˈiːfʌndz",
+    "advocate": "ˈædvəkət", "advocates": "ˈædvəkəts", "delegate": "dˈɛlɪɡət", "delegates": "dˈɛlɪɡəts",
+    "affiliate": "əfˈɪliət", "affiliates": "əfˈɪliəts", "associate": "əsˈoʊsiət", "associates": "əsˈoʊsiəts",
 }
 
 TOKEN = re.compile(r"[A-Za-z][A-Za-z'’]*|[0-9][0-9,.]*|[^\sA-Za-z0-9]")
@@ -183,6 +205,19 @@ def choices(text):
             continue
         before = tokens[i - 1][2].lower() if i else ""
         after = tokens[i + 1][2].lower() if i + 1 < len(tokens) else ""
+        # "The close of trading", "polls close at 8" and "close at 7" all end in a z.
+        if word == "close" and (before in CLOSERS or before == "the" and after in ("of", "after", ".", ",")
+                                or after == "at" and i + 2 < len(tokens) and tokens[i + 2][2][:1].isdigit()
+                                or after == "or" and i + 2 < len(tokens) and tokens[i + 2][2] in ("suspend", "sell", "cut")):
+            yield start, end, word, "verb"
+            continue
+        if word == "suspect" and before in SUSPECTERS:
+            yield start, end, word, "verb"
+            continue
+        # "Access to records", "led to contracts": "to" before a plural is never the start of a verb.
+        if before == "to" and word.endswith("s"):
+            yield start, end, word, "noun"
+            continue
         if before in NOUN_BEFORE or before[:1].isdigit() or before.endswith("'s") or after in NOUN_AFTER:
             yield start, end, word, "noun"
         elif word in ALSO_ADJECTIVES:

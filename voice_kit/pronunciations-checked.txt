@@ -18,8 +18,6 @@ ACIPCO
 Ackerville
 Acklen
 Acklocknayke
-ACLED
-ACLU
 Adalene
 Adama
 Adamsville
@@ -48,7 +46,6 @@ Agrarians
 Agung
 Ahaya
 Ahosulga
-AHSAA
 Aigleville
 Aimwell
 Aircrewman
@@ -79,7 +76,6 @@ Alena
 Alexandre
 Algood
 algorithm
-ALGOtraffic
 Alibaba
 Alibamu
 Alicante
@@ -269,7 +265,6 @@ BABKA
 Babul
 Babylonia
 Backcountry
-Badenoch
 Baggenstoss
 Baggers
 Baghdad
@@ -393,7 +388,6 @@ Beyachad
 Bieberstein
 Biggart
 Bijou
-Biletnikoff
 Billingham
 Billiris
 Billitz
@@ -451,7 +445,6 @@ Bonnerot
 Booger
 Bookertown
 Bootsville
-Boozman
 Borchuck
 Borghini
 Borghinis
@@ -979,7 +972,6 @@ Darian
 Dario
 Darlia
 DARPA
-Darragh
 Darren
 DART
 Datson
@@ -1068,7 +1060,6 @@ Disengagement
 Dismals
 Dixona
 Dmitry
-Dnipro
 Doaks
 Dobyns
 Dobyville
@@ -1355,7 +1346,6 @@ Firebase
 Firemark
 Firescald
 Firment
-FISA
 Fishbed
 Fishdam
 Fitchard
@@ -1406,7 +1396,6 @@ Fradozia
 Franklintown
 Fransisco
 Franz
-François
 Frascati
 Fraterville
 Fredericton
@@ -1454,7 +1443,6 @@ Gainestown
 Gaineswood
 Galberry
 Galilaeo
-Galilei
 Gallabat
 Galliano
 Gallie
@@ -1535,7 +1523,6 @@ Goldville
 Golesh
 Golesh's
 Goliad
-Gonzaga
 González
 Goodlettsville
 Goodwater
@@ -1593,7 +1580,6 @@ Growler
 Gruetli
 Guacara
 Guana
-Guangxi
 Guantanamo
 Guantánamo
 Guaranty
@@ -1613,7 +1599,6 @@ Gurez
 Gurleysville
 Gutsens
 Gálvez
-Gérard
 Haardt
 Haast
 HABS
@@ -1812,7 +1797,6 @@ Ignazio
 Igous
 Ikes
 Ilcombe
-Illini
 Ilovik
 Immaculate
 Immokalee
@@ -1865,7 +1849,6 @@ Isola
 isthmian
 Itchepuckesassa
 Itta
-Ituri
 Ivandale
 Ivitachuco
 Iwo
@@ -1874,9 +1857,7 @@ Jabez
 Jabrun
 Jacksboro
 Jacque
-Jae
 Jagua
-Jair
 Jaljulia
 Jamarion
 Jangi
@@ -1963,7 +1944,6 @@ Kenners
 Kenseth
 Kents
 Kentuck
-Kerch
 Kerk
 Ketchall
 Kettlefoot
@@ -1997,7 +1977,6 @@ Kinlock
 Kirkview
 Kissengen
 Kittyton
-Kivu
 Kix
 Kizilelma
 Kleeck
@@ -2460,7 +2439,6 @@ Murrill
 Muscadine
 Mushait
 Muslim
-Mykhailo
 Mylrea
 Myong
 NAACP
@@ -2828,7 +2806,6 @@ Polkville
 Pollinator
 Polyclinic
 Polymarket
-Pompei
 Pomy
 Poro
 Portavant
@@ -3171,7 +3148,6 @@ Shaut
 Shavin
 Sheave
 Shebra
-Shehbaz
 Sheikh
 Sheinbaum
 Shelbridge
@@ -3505,7 +3481,6 @@ Terrapin
 Terrett
 Teter
 Texar
-Thales
 Thamel
 Tharlow
 thermobaric
@@ -3561,7 +3536,6 @@ Toppino
 Topside
 Toqua
 tormented
-Toulon
 Toure
 Towhead
 Townsite
@@ -3625,7 +3599,6 @@ Tyng
 Tyree
 Tyrus
 Tysonville
-Tübingen
 UCAV
 Ucommune
 Ueland
@@ -3894,7 +3867,6 @@ Yamasee
 Yamassee
 Yamato
 Yanceys
-Yangon
 Yankeetown
 Yarbo
 Yashar
@@ -3953,7 +3925,6 @@ Zornville
 Zuma
 Zurhorst
 Zveare
-Zverev
 Zwerg
 Zyan
 Ábrego
