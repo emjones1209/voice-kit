@@ -102,6 +102,11 @@ class Text(unittest.TestCase):
         }.items():
             self.assertEqual(speakable(text), said)
 
+    def test_odds_and_sentence_ends(self):
+        self.assertEqual(speakable('A "50-50, maybe 70-30" chance'), 'A "50 50, maybe 70 30" chance')
+        self.assertEqual(speakable("Won 70-30 on Friday"), "Won 70 to 30 on Friday")
+        self.assertEqual(speakable("Sold in the U.K. The law and the U.S. House"), "Sold in the UK. The law and the US House")
+
     def test_abbreviations(self):
         self.assertEqual(speakable("Built ca. 1807 by Wm. Garrison."), "Built circa eighteen oh seven by William Garrison.")
         self.assertEqual(speakable("Brig. Gen. Lee and Maj. Gen. Hood"), "Brigadier General Lee and Major General Hood")
@@ -134,6 +139,12 @@ class Phonemes(unittest.TestCase):
     def test_fixes_apply_with_endings(self):
         fix = lexicon.load()["Houthi"]
         self.assertIn(fix + "z", self.ph.phonemes("The Houthis said."))
+
+    def test_ending_sounds(self):
+        from voice_kit.phonemes import with_ending
+        self.assertEqual(with_ending("hɑːmˈɑːs", "'s"), "hɑːmˈɑːsᵻz")
+        self.assertEqual(with_ending("hˈɛɡsɛθ", "'s"), "hˈɛɡsɛθs")
+        self.assertEqual(with_ending("hˈuːθi", "s"), "hˈuːθiz")
 
     def test_curly_apostrophes(self):
         self.assertIn(lexicon.load()["B'nai"], self.ph.phonemes("Temple B’nai Sholom."))

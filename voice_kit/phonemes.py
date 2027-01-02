@@ -35,6 +35,14 @@ def kokoro_vowels(phonemes):
                   else m[0].replace("ɐ", "ə"), phonemes)
 
 
+def with_ending(phonemes, ending):
+    """Add a plural or possessive ending: "Hamas's" gets an extra syllable, "Hegseth's" an "s" sound."""
+    if not ending:
+        return phonemes
+    last = phonemes[-1]
+    return phonemes + ("ᵻz" if last in "szʃʒ" else "s" if last in "ptkfθ" else "z")
+
+
 class Phonemizer:
     def __init__(self, espeak, extra=None):
         """espeak: a function (text, lang) -> espeak phonemes, such as Kokoro's tokenizer.phonemize.
@@ -60,7 +68,7 @@ class Phonemizer:
         phonemize = lambda t: kokoro_vowels(self.espeak(t, lang)) if t.strip() else ""
         swaps = []   # (start, end, phonemes)
         if self.pattern:
-            swaps += [(m.start(), m.end(), self.lexicon[m[1].replace("’", "'")] + ("z" if m[2] else ""))
+            swaps += [(m.start(), m.end(), with_ending(self.lexicon[m[1].replace("’", "'")], m[2]))
                       for m in self.pattern.finditer(text)]
         for start, end, word, kind in choices(text):
             if kind not in ("noun", "verb"):   # a sense with fixed phonemes ("lead" the metal)

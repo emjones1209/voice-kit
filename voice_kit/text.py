@@ -178,6 +178,10 @@ def speakable(text):
     t = re.sub(r"(\d)\.(\d)", r"\1 point \2", t)                                   # 3.5 million (cents handled above)
     t = re.sub(r"(\d)\s?%", r"\1 percent", t)
     t = re.sub(r"\bNo\. (\d)", r"number \1", t)
+    # "50-50" and "a 70-30 chance" are odds, not scores: "50 50", "70 30".
+    t = re.sub(r"(?<![\d-])50-50(?![\d-])", "50 50", t)
+    t = re.sub(r"(?<![\d-])(\d\d)-(\d\d)(?=[\"”]? (?:chance|odds|split)\b)",
+               lambda m: f"{m[1]} {m[2]}" if int(m[1]) + int(m[2]) == 100 else m[0], t)
     t = re.sub(r"(\d)-(\d)", r"\1 to \2", t)                                        # scores, records, ranges
     t = re.sub(r"\b(\d{1,2}(?::\d\d)?) ?([ap])\.?m\.? CT\b", r"\1 \2.m. Central", t)
     # "a.m." makes the voice stop at each dot; "AM" runs the letters together. Keep the full stop
@@ -188,6 +192,9 @@ def speakable(text):
     # "7:30" -> "7 30", "7:05" -> "7 oh 5", "7:00" -> "7": the colon makes the voice pause.
     t = re.sub(r"\b(\d{1,2}):(\d)(\d)\b", lambda m: m[1] + ("" if m[2] + m[3] == "00" else f" oh {m[3]}" if m[2] == "0" else f" {m[2]}{m[3]}"), t)
     # The voice pauses at each dot in "U.S." or "U.N."; without dots it runs the letters together.
+    # Keep the full stop before a word that can only start a new sentence ("in the U.K. The law").
+    t = re.sub(r"\b((?:[A-Z]\.){2,})(?= (?:The|It|He|She|They|We|But|In|That|This|These|Those|If|When|While|Its|His|Her|Their)\b)",
+               lambda m: m[1].replace(".", "") + ".", t)
     t = re.sub(r"\b((?:[A-Z]\.){2,})(?=(\s*$)?)", lambda m: m[1].replace(".", "") + ("." if m[2] is not None else ""), t)
     # Web addresses: "AL.com" -> "AL dot com"; otherwise the voice skips the dot.
     t = re.sub(r"\b([A-Za-z0-9-]+)\.(com|org|net|gov|edu|io|ai|tv|news)\b", r"\1 dot \2", t)

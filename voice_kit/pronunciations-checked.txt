@@ -175,6 +175,7 @@ Armands
 Armelle
 armorer
 Arna
+Arnau
 Arnett
 Arnhem
 Arnould
@@ -284,8 +285,8 @@ Ballfield
 ballplayers
 Balochistan
 Bamma
-bandshell
 Bandshell
+bandshell
 Baradat
 Baranoff
 Baratz
@@ -546,8 +547,8 @@ Burkville
 Burlesons
 Burndine
 Burneys
-burra
 Burra
+burra
 Burrall
 Burrell
 Burslem
@@ -974,6 +975,7 @@ Darlia
 DARPA
 Darren
 DART
+Dassey
 Datson
 Daugette
 Daugherty
@@ -991,8 +993,8 @@ Dearbon
 Deatsville
 DeBardeleben
 DeBary
-Deberry
 DeBerry
+Deberry
 DeBow
 DeCaterina
 Decaturville
@@ -1083,6 +1085,7 @@ Doryan
 Dosimetry
 Doublehead
 Doubleheads
+Douce
 Doughty
 Douthrittville
 Dowell
@@ -1234,8 +1237,8 @@ Enon
 enslavers
 Enslens
 enthroned
-entrenchments
 Entrenchments
+entrenchments
 Entrepreneurs
 Eosary
 Epsibeth
@@ -1321,6 +1324,7 @@ Felburn
 Feldhase
 Fellsmere
 Feltham
+Fem
 Fendall
 Fenns
 Ferlita
@@ -1378,6 +1382,7 @@ Fonusa
 Foragers
 Fordata
 forded
+Fordow
 Fordville
 Forkland
 Forkvale
@@ -1954,6 +1959,7 @@ Kh
 Khafji
 Khalifa
 Kham
+Khamenei
 Khamis
 Khanna
 Kharkiv
@@ -2029,8 +2035,8 @@ lah
 Lairdland
 Lakenheath
 Lambuth
-lamolithic
 Lamolithic
+lamolithic
 Lanark
 Landbridge
 Landerdale
@@ -2141,8 +2147,8 @@ louvered
 Louvin
 Loval
 Lovedale
-Loveliest
 loveliest
+Loveliest
 Loveman
 Loveville
 Loxley
@@ -2236,6 +2242,7 @@ Marzoni
 Masaryktown
 Maschmeyer
 Mashat
+Mashhad
 Masingale
 Masonville
 masquerades
@@ -2376,6 +2383,7 @@ Mofel
 Mogadishu
 Mohapatra
 MOJO
+Mojtaba
 Molluscan
 Molniya
 Molyneux
@@ -2558,11 +2566,11 @@ Oaklawn
 Oakleigh
 Oakside
 Oakview
-obelisk
 Obelisk
+obelisk
 obelisks
-oceanarium
 Oceanarium
+oceanarium
 Ocheeseulga
 Ochisi
 Ochuse
@@ -2877,8 +2885,8 @@ Qassem
 Qayden
 Qiulae
 quadcopter
-Quadrangle
 quadrangle
+Quadrangle
 quarried
 Quarryville
 quartered
@@ -2918,8 +2926,8 @@ Rawlingsville
 Readyville
 rebounds
 reburied
-recompression
 Recompression
+recompression
 Recordhunter
 recrossed
 Reddicks
@@ -2953,12 +2961,12 @@ reputational
 rerun
 researcher
 researcher's
-Researchers
 researchers
+Researchers
 resistivity
 resource
-Resources
 resources
+Resources
 resubscribe
 retaliates
 retrial
@@ -3401,8 +3409,8 @@ Swatting
 Sweetgum
 Sweett
 Swingles
-Syllabary
 syllabary
+Syllabary
 Synodical
 Synogogue
 Tabard
@@ -3410,6 +3418,7 @@ tackler
 Taganrog
 Tahaad
 Tahn
+Tahoe
 Taiex
 Taiwan
 taka
@@ -3462,6 +3471,7 @@ Tavien
 Tawasa
 Taybeh
 TDOT
+Te'Yala
 Techdiver
 TECO
 Tedfords
@@ -3542,6 +3552,7 @@ Townsite
 Trabue
 trafficked
 Trainshed
+Trampas
 Tramway
 Tranquilla
 transgender
@@ -3610,8 +3621,8 @@ Umeozulu
 Unassigned
 uncarved
 Unconquered
-Uncrewed
 uncrewed
+Uncrewed
 Undurraga
 UNESCO
 unexamined
@@ -3773,8 +3784,8 @@ Westmoreland
 Westview
 Westville
 Wever
-Wharves
 wharves
+Wharves
 Wheatlands
 Wheelocktown
 Whilldin
